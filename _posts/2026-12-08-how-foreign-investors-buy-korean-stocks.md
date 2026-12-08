@@ -45,7 +45,7 @@ That concentration is the single most important fact for anyone choosing an acce
 
 This is the route most non-Korean investors use, and for small tickets it is usually the sensible one. Two funds matter.
 
-| | EWY (iShares) | FLKR (Franklin) |
+| Fund | EWY (iShares) | FLKR (Franklin) |
 | --- | --- | --- |
 | Index | MSCI Korea 25/50 Daily 25 Capped | FTSE South Korea Capped |
 | Expense ratio | 0.59% | 0.09% |
