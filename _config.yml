@@ -21,11 +21,7 @@ author:
   bio: "An English-language brief on Korean equities, written from Seoul and updated with primary sources."
 
 # SEO / feed / sitemap
-twitter:
-  card: summary_large_image
-
-social:
-  name: "K-Stock Brief"
+# No Twitter/X handle is configured, so jekyll-seo-tag omits twitter cards.
 
 plugins:
   - jekyll-seo-tag
