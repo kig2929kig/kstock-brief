@@ -25,11 +25,10 @@ This is the structure behind those numbers: what high-bandwidth memory (HBM) act
 | Operating profit | ₩107.4tn (+20% QoQ) | ₩83.3tn (+38% QoQ) |
 | Operating margin | 55.0% | 80.0% |
 | Net profit | ₩75.1tn | ₩39.8tn |
-| Memory revenue | ₩140.7tn | ₩104.6tn |
 | Semiconductor operating profit | ₩106.5tn (DS division) | ₩83.3tn |
 | HBM revenue share, Q2 2026 | 33% | 50% |
 
-Samsung is the bigger company by revenue and the more diversified one: memory, foundry, smartphones, displays and consumer electronics. Its Device Solutions division supplied 99.1% of group operating profit, while the device business posted a small operating loss of ₩0.8tn. SK hynix is essentially a memory company — and in the current cycle, that purity has produced the higher margin.
+Samsung is the bigger company by revenue and the more diversified one: memory, foundry, smartphones, displays and consumer electronics. Its Device Solutions division supplied 99.1% of group operating profit, while the device business posted a small operating loss of ₩0.8tn. Memory alone generated ₩140.7 trillion of sales. SK hynix is essentially a memory company — and in the current cycle, that purity has produced the higher margin.
 
 Both companies' profits are dominated by price, not volume. SK hynix said DRAM average selling prices rose by a high-20% figure sequentially in the third quarter, while NAND ASPs rose by a mid-20% figure. Samsung said DRAM ASPs rose about 40% quarter on quarter in the fourth quarter of 2025 and kept climbing. When the price of the product doubles, an operating margin of 76% becomes 80%.
 
@@ -103,7 +102,7 @@ The index bottomed at 4,697.51 on 25 November, then rallied 17% in six sessions 
 
 ## Two ways to own the same cycle
 
-| | Samsung Electronics | SK hynix |
+| Metric | Samsung Electronics | SK hynix |
 | --- | --- | --- |
 | What you get | Memory plus foundry, phones, displays | Pure memory, HBM-weighted |
 | HBM position | 33% share, rising; HBM4 first to ship | 50% share, volume leader; HBM4 ramping |
