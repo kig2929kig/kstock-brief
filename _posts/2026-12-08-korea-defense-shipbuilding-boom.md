@@ -68,7 +68,7 @@ Brokers cut target prices sharply — Samsung Securities to ₩1.0m from ₩1.36
 
 New orders did keep coming in 2026, just not in size: a K9 contract with Spain's Indra in August, a €410m deal to supply 18 Chunmoo launchers to Croatia in September, and a prototype contract for the US Army's Mobile Tactical Cannon through its US unit.
 
-> **The distinction that matters.** A defense contractor's revenue is a function of delivery schedules, not demand. Hanwha's backlog barely moved; its quarterly profit halved. That is why the sector trades on order intake and delivery cadence rather than on the headline backlog number: Hanwha's backlog slipped about 8% while its quarterly profit halved.
+> **The distinction that matters.** A defense contractor's revenue is a function of delivery schedules, not demand. Hanwha's backlog slipped about 8% while its quarterly profit halved — which is why the sector trades on order intake and delivery cadence rather than on the headline backlog number.
 
 ## The rest of the defense complex
 
@@ -134,7 +134,7 @@ The two industries have been valued very differently in 2026.
 
 ## Five things to watch in 2027
 
-1. **The third Poland K2 contract (about ₩9 trillion)** and the K9 follow-on (₩5.8tn). These are the single largest identified pieces of the defense pipeline.
+1. **The third Poland K2 contract (about ₩9 trillion)** and the K9 follow-on (₩5.8tn). Together they are among the largest identified pieces of the defense pipeline.
 2. **Romania's K2 order (₩10.7tn)** and the UAE air-defence programme (₩13.5–20.3tn). Both have been in negotiation for more than a year.
 3. **US Navy MRO converting into construction.** Watch for a second LSM award, an HD Kiewit groundbreaking, and any change to the rules on repairing combat ships abroad.
 4. **LNG carrier orders.** Korean yards took 58% of 2026 orders; a wave of US LNG project sanctions would extend the backlog into 2029.
