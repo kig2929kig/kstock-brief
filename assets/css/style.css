@@ -342,6 +342,17 @@ p { margin: 0 0 1.1em; }
   .footer-brand { grid-column: 1 / -1; }
 }
 
+@media (max-width: 959px) {
+  /* Let readers swipe a chart wider than the phone screen. */
+  .post-body figure {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    padding-bottom: 6px;
+  }
+  .post-body figure img { width: 860px; max-width: none; }
+  .post-body figure figcaption { width: 100%; max-width: 100%; }
+}
+
 @media (max-width: 680px) {
   body { font-size: 16px; }
   .wrap, .wrap-narrow { width: calc(100% - 32px); }
@@ -358,8 +369,12 @@ p { margin: 0 0 1.1em; }
   .post-nav-next { text-align: left; }
   .footer-inner { grid-template-columns: 1fr; gap: 26px; }
   .brand-text em { display: none; }
-  .site-nav { gap: 4px 14px; }
-  .site-nav a { font-size: 0.84rem; }
+  .site-nav { gap: 4px 12px; }
+  .site-nav a { font-size: 0.82rem; }
+}
+
+@media (max-width: 480px) {
+  .site-nav a:first-child { display: none; }
 }
 
 @media print {
