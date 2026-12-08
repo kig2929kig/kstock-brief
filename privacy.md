@@ -81,4 +81,4 @@ If this policy changes, the "Last updated" date above changes with it, and mater
 
 ## Contact
 
-**kig2929kig@gmail.com**. The same address is the one published on the site's publisher page, so it is the right place for privacy questions, corrections and anything else about K-Stock Brief.
+**kig2929kig@gmail.com** — for privacy questions, corrections, or anything else about K-Stock Brief.
