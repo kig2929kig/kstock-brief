@@ -195,8 +195,15 @@ def main() -> int:
 
     # -------------------------------------------------------------- layouts
     for name in ("default", "home", "post", "page", "category"):
-        if not (ROOT / f"_layouts/{name}.html").exists():
+        layout_path = ROOT / f"_layouts/{name}.html"
+        if not layout_path.exists():
             err(f"missing layout {name}")
+            continue
+        layout_text = layout_path.read_text()
+        if not layout_text.startswith("---"):
+            err(f"_layouts/{name}.html: missing front matter (layout will not be wrapped)")
+        elif name != "default" and "layout: default" not in layout_text.split("---", 2)[1]:
+            err(f"_layouts/{name}.html: does not declare layout: default")
     head = (ROOT / "_includes/head.html").read_text()
     if "{% seo %}" not in head:
         err("_includes/head.html: missing {% seo %}")
