@@ -55,18 +55,18 @@ def chart_routes() -> Path:
     ax.set_ylim(0, 1)
     ax.axis("off")
 
-    ax.text(0.035, 0.945, "Four ways to own Korean equities", fontsize=25, fontweight="bold",
+    ax.text(0.035, 0.945, "Four ways to own Korean equities", fontsize=31, fontweight="bold",
             color=INK, va="top")
     ax.text(0.035, 0.893,
             "What a non-Korean investor actually buys, what it costs, and how long it takes to start",
-            fontsize=11.5, color=MUTED, va="top")
-    ax.text(0.966, 0.945, "As of 8 Dec 2026", fontsize=9.5, color=MUTED, ha="right", va="top")
+            fontsize=14, color=MUTED, va="top")
+    ax.text(0.966, 0.945, "As of 8 Dec 2026", fontsize=12, color=MUTED, ha="right", va="top")
 
     cols = [
         ("Route", 0.035, 0.135),
-        ("What you own", 0.185, 0.245),
-        ("Annual cost", 0.445, 0.135),
-        ("Setup", 0.600, 0.115),
+        ("What you own", 0.215, 0.225),
+        ("Annual cost", 0.455, 0.130),
+        ("Setup", 0.605, 0.110),
         ("Best for", 0.735, 0.230),
     ]
 
@@ -112,7 +112,7 @@ def chart_routes() -> Path:
     # header row
     ax.add_patch(Rectangle((0.035, top - head_h), 0.930, head_h, facecolor=NAVY, edgecolor="none"))
     for label, x, _ in cols:
-        ax.text(x + 0.012, top - head_h / 2, label.upper(), fontsize=8.6, color="#e8e2d4",
+        ax.text(x + 0.012, top - head_h / 2, label.upper(), fontsize=11.5, color="#e8e2d4",
                 fontweight="bold", va="center", ha="left")
 
     for i, (route, own, cost, setup, best, kind) in enumerate(rows):
@@ -125,38 +125,38 @@ def chart_routes() -> Path:
         kind_label = {"ETF": "Fund", "ADR": "Receipt", "DIRECT": "Direct"}[kind]
         ax.add_patch(Rectangle((cols[0][1] + 0.004, y + 0.020), 0.005, row_h - 0.040,
                                facecolor=tag_color, edgecolor="none"))
-        ax.text(cols[0][1] + 0.020, y + row_h / 2 + 0.018, route, fontsize=12.5,
+        ax.text(cols[0][1] + 0.020, y + row_h / 2 + 0.018, route, fontsize=15,
                 fontweight="bold", color=INK, va="center")
-        ax.text(cols[0][1] + 0.020, y + row_h / 2 - 0.030, kind_label, fontsize=7.4,
+        ax.text(cols[0][1] + 0.020, y + row_h / 2 - 0.030, kind_label, fontsize=9.5,
                 color=tag_color, va="center", fontweight="bold")
 
         ax.text(cols[1][1], y + row_h / 2 + 0.006,
-                textwrap.fill(own, 34), fontsize=9.4, color=INK_SOFT, va="center", linespacing=1.45)
+                textwrap.fill(own, 34), fontsize=12, color=INK_SOFT, va="center", linespacing=1.45)
         ax.text(cols[2][1], y + row_h / 2 + 0.006,
-                textwrap.fill(cost, 15), fontsize=9.6, color=INK, va="center",
+                textwrap.fill(cost, 15), fontsize=12.2, color=INK, va="center",
                 fontweight="bold", linespacing=1.45)
         ax.text(cols[3][1], y + row_h / 2 + 0.006,
-                textwrap.fill(setup, 13), fontsize=9.4, color=INK_SOFT, va="center", linespacing=1.45)
+                textwrap.fill(setup, 13), fontsize=12, color=INK_SOFT, va="center", linespacing=1.45)
         ax.text(cols[4][1], y + row_h / 2 + 0.006,
-                textwrap.fill(best, 30), fontsize=9.4, color=INK_SOFT, va="center", linespacing=1.45)
+                textwrap.fill(best, 30), fontsize=12, color=INK_SOFT, va="center", linespacing=1.45)
 
     ax.plot([0.035, 0.965], [0.205, 0.205], color=LINE, linewidth=1)
 
     ax.text(0.035, 0.170,
             "Key numbers behind the table",
-            fontsize=8.4, fontweight="bold", color=INK, va="top")
+            fontsize=10.8, fontweight="bold", color=INK, va="top")
     ax.text(0.035, 0.132,
             "EWY: $21.1bn, 0.59% fee, SK hynix 23.2% + Samsung 20.5% of the fund   ·   "
             "FLKR: $1.7bn, 0.09% fee   ·   KRX: 0.20% tax on sales   ·   Dividend withholding 22% (15% under a treaty)",
-            fontsize=8.6, color=INK_SOFT, va="top")
+            fontsize=11.2, color=INK_SOFT, va="top")
 
     ax.text(0.035, 0.070,
             "Sources: iShares EWY holdings and product page (7 Dec 2026); Franklin FTSE South Korea ETF (30 Nov 2026); Korea Exchange; "
             "Korea Financial Services Commission; Income Tax Act and 2025 tax reform.",
-            fontsize=7.4, color=MUTED, va="top")
+            fontsize=9.4, color=MUTED, va="top")
     ax.text(0.035, 0.040,
             "For information only. Not investment advice. Fees are annual fund expenses; brokerage commissions and FX spreads are separate.",
-            fontsize=7.4, color=MUTED, va="top")
+            fontsize=9.4, color=MUTED, va="top")
 
     path = OUT / "korea-access-routes.png"
     fig.savefig(path, bbox_inches="tight", pad_inches=0.18)
@@ -186,19 +186,19 @@ def chart_memory() -> Path:
     ax.scatter([5 + 0.72], [9114.55], s=70, color=NAVY, zorder=5, marker="o")
     ax.plot([5 + 0.72, 5 + 0.72], [9114.55, 8476.48], color=NAVY, linewidth=1, linestyle=(0, (2, 2)))
     ax.annotate("Record close 9,114.55\n22 Jun 2026", xy=(5 + 0.72, 9114.55),
-                xytext=(6.55, 9300), fontsize=8.6, color=NAVY, fontweight="bold",
+                xytext=(6.55, 9300), fontsize=10.8, color=NAVY, fontweight="bold",
                 va="center", ha="left",
                 arrowprops=dict(arrowstyle="-", color=NAVY, linewidth=0.8))
     ax.annotate("8 Dec: 5,328.41\n(+26.4% YTD)", xy=(12, 5328.41), xytext=(9.55, 4350),
-                fontsize=8.6, color=INK_SOFT, va="center", ha="left",
+                fontsize=10.8, color=INK_SOFT, va="center", ha="left",
                 arrowprops=dict(arrowstyle="-", color=MUTED, linewidth=0.8))
 
-    ax.set_title("KOSPI in 2026: to 9,114 and back", fontsize=15, fontweight="bold",
+    ax.set_title("KOSPI in 2026: to 9,114 and back", fontsize=19, fontweight="bold",
                  loc="left", color=INK, pad=34)
     ax.text(0, 1.055, "Month-end closes, index points; the June peak is the record intraday-month close",
-            transform=ax.transAxes, fontsize=8.6, color=MUTED)
+            transform=ax.transAxes, fontsize=10.8, color=MUTED)
     ax.set_xticks(x)
-    ax.set_xticklabels(months, fontsize=8.2)
+    ax.set_xticklabels(months, fontsize=10)
     ax.set_ylim(3800, 9800)
     ax.yaxis.set_major_formatter(FuncFormatter(lambda v, _: f"{v:,.0f}"))
     ax.grid(axis="y", color=LINE, linewidth=0.8)
@@ -214,16 +214,16 @@ def chart_memory() -> Path:
     y = [2, 1, 0]
     ax2.barh(y, shares, height=0.52, color=colors, zorder=3)
     for yi, value in zip(y, shares):
-        ax2.text(value + 1.6, yi, f"{value}%", va="center", fontsize=12, fontweight="bold", color=INK)
+        ax2.text(value + 1.6, yi, f"{value}%", va="center", fontsize=15, fontweight="bold", color=INK)
     ax2.set_yticks(y)
-    ax2.set_yticklabels(names, fontsize=10.5, color=INK)
+    ax2.set_yticklabels(names, fontsize=12.5, color=INK)
     ax2.set_xlim(0, 60)
     ax2.set_xticks([0, 20, 40, 60])
-    ax2.set_xticklabels(["0", "20", "40", "60%"], fontsize=8.2)
-    ax2.set_title("HBM revenue share, Q2 2026", fontsize=15, fontweight="bold",
+    ax2.set_xticklabels(["0", "20", "40", "60%"], fontsize=10)
+    ax2.set_title("HBM revenue share, Q2 2026", fontsize=19, fontweight="bold",
                   loc="left", color=INK, pad=34)
     ax2.text(0, 1.055, "Counterpoint Research; shares may not sum to 100% after rounding",
-             transform=ax2.transAxes, fontsize=8.6, color=MUTED)
+             transform=ax2.transAxes, fontsize=10.8, color=MUTED)
     ax2.grid(axis="x", color=LINE, linewidth=0.8)
     ax2.set_axisbelow(True)
     for spine in ("top", "right", "left"):
@@ -232,9 +232,9 @@ def chart_memory() -> Path:
     fig.text(0.065, 0.035,
              "Sources: Korea Exchange and Bank of Korea ECOS month-end closes; TickerStat (8 Dec 2026) for the year-to-date level; "
              "Counterpoint Research via Seoul Economic Daily (3 Sep 2026).",
-             fontsize=7.4, color=MUTED)
+             fontsize=9.2, color=MUTED)
     fig.text(0.065, 0.012, "For information only. Not investment advice.",
-             fontsize=7.4, color=MUTED)
+             fontsize=9.2, color=MUTED)
 
     path = OUT / "korea-memory-duopoly.png"
     fig.savefig(path, bbox_inches="tight", pad_inches=0.18)
@@ -245,8 +245,8 @@ def chart_memory() -> Path:
 def chart_industries() -> Path:
     """Order backlogs and 2026 order intake for Korea's big three shipyards."""
     fig = plt.figure(figsize=(13.2, 5.8), dpi=200)
-    gs = fig.add_gridspec(1, 2, width_ratios=[1, 1], wspace=0.34,
-                          left=0.14, right=0.965, top=0.80, bottom=0.17)
+    gs = fig.add_gridspec(1, 2, width_ratios=[1, 1], wspace=0.46,
+                          left=0.19, right=0.965, top=0.80, bottom=0.17)
 
     names = ["HD Korea Shipbuilding\n& Offshore Engineering", "Samsung Heavy\nIndustries", "Hanwha Ocean"]
     backlog = [72.36, 34.90, 31.71]
@@ -257,14 +257,15 @@ def chart_industries() -> Path:
     y = [2, 1, 0]
     ax.barh(y, backlog, height=0.5, color=colors, zorder=3)
     for yi, value in zip(y, backlog):
-        ax.text(value + 1.6, yi, f"KRW {value:,.1f}tn", va="center", fontsize=11,
+        ax.text(value + 1.6, yi, f"KRW {value:,.1f}tn", va="center", fontsize=13.5,
                 fontweight="bold", color=INK)
     ax.set_yticks(y)
-    ax.set_yticklabels(names, fontsize=9.6, color=INK)
-    ax.set_xlim(0, 90)
-    ax.set_title("Order backlog, 30 Sep 2026", fontsize=15, fontweight="bold", loc="left", pad=34)
+    ax.set_yticklabels(names, fontsize=11.5, color=INK)
+    ax.set_xlim(0, 112)
+    ax.set_xticks([0, 20, 40, 60, 80, 100])
+    ax.set_title("Order backlog, 30 Sep 2026", fontsize=19, fontweight="bold", loc="left", pad=34)
     ax.text(0, 1.06, "Shipbuilding and offshore order value not yet recognised as revenue",
-            transform=ax.transAxes, fontsize=8.6, color=MUTED)
+            transform=ax.transAxes, fontsize=10.8, color=MUTED)
     ax.grid(axis="x", color=LINE, linewidth=0.8)
     ax.set_axisbelow(True)
     for spine in ("top", "right", "left"):
@@ -273,15 +274,15 @@ def chart_industries() -> Path:
     ax2 = fig.add_subplot(gs[1])
     ax2.barh(y, orders, height=0.5, color=colors, zorder=3)
     for yi, value in zip(y, orders):
-        ax2.text(value + 0.35, yi, f"${value:,.2f}bn", va="center", fontsize=11,
+        ax2.text(value + 0.35, yi, f"${value:,.2f}bn", va="center", fontsize=13.5,
                  fontweight="bold", color=INK)
     ax2.set_yticks(y)
     ax2.set_yticklabels(["HD Hyundai\n(shipbuilding)", "Samsung Heavy\nIndustries", "Hanwha Ocean"],
-                        fontsize=9.6, color=INK)
+                        fontsize=11.5, color=INK)
     ax2.set_xlim(0, 23)
-    ax2.set_title("New orders won, Jan–Sep 2026", fontsize=15, fontweight="bold", loc="left", pad=34)
+    ax2.set_title("New orders won, Jan–Sep 2026", fontsize=19, fontweight="bold", loc="left", pad=34)
     ax2.text(0, 1.06, "HD Hyundai took 176 vessels, above its full-year target",
-             transform=ax2.transAxes, fontsize=8.6, color=MUTED)
+             transform=ax2.transAxes, fontsize=10.8, color=MUTED)
     ax2.grid(axis="x", color=LINE, linewidth=0.8)
     ax2.set_axisbelow(True)
     for spine in ("top", "right", "left"):
@@ -289,14 +290,14 @@ def chart_industries() -> Path:
 
     fig.text(0.035, 0.075,
              "Defense is lumpier: Korea's arms export orders reached $10.1bn in the first eleven months of 2026,",
-             fontsize=8.6, color=INK_SOFT)
+             fontsize=10.5, color=INK_SOFT)
     fig.text(0.035, 0.048,
              "about 66% of the $15.4bn booked in all of 2025 — while the big four's Q3 operating profit fell 33% year on year.",
-             fontsize=8.6, color=INK_SOFT)
+             fontsize=10.5, color=INK_SOFT)
     fig.text(0.035, 0.012,
              "Sources: company Q3 2026 filings (DART); MoneyToday and Financial News (Oct–Nov 2026); Kukmin Daily (3 Dec 2026). "
              "For information only. Not investment advice.",
-             fontsize=7.2, color=MUTED)
+             fontsize=9, color=MUTED)
 
     path = OUT / "korea-defense-shipbuilding.png"
     fig.savefig(path, bbox_inches="tight", pad_inches=0.18)

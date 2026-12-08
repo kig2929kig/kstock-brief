@@ -253,8 +253,22 @@ p { margin: 0 0 1.1em; }
 .post-body td:first-child { font-weight: 600; color: var(--ink); }
 
 .post-body figure { margin: 2.2em 0; }
-.post-body figure img { border: 1px solid var(--line); border-radius: 8px; background: #f7f5f0; }
+.post-body figure img { width: 100%; border: 1px solid var(--line); border-radius: 8px; background: #f7f5f0; }
 .post-body figcaption { font-size: 0.78rem; color: var(--muted); margin-top: 10px; line-height: 1.5; }
+
+/* Infographics need more width than the reading column to stay legible. */
+@media (min-width: 960px) {
+  .post-body figure {
+    width: min(1120px, calc(100vw - 64px));
+    margin-left: 50%;
+    transform: translateX(-50%);
+  }
+  .post-body figcaption {
+    max-width: 730px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
 
 .post-body .sources { font-size: 0.82rem; color: var(--ink-soft); padding-left: 1.1em; }
 .post-body .sources li { margin-bottom: 0.5em; }
