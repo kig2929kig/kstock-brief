@@ -1,7 +1,9 @@
 <!-- start custom head snippets -->
 
-<!-- Google AdSense -->
+<!-- Google AdSense — not loaded on the 404 page (GitHub Pages serves it with the site, and AdSense does not allow ads on pages without content) -->
+{% unless page.url == '/404.html' or page.permalink == '/404.html' %}
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4538805184582747" crossorigin="anonymous"></script>
+{% endunless %}
 
 <!-- Favicon -->
 <link rel="icon" type="image/svg+xml" href="{{ '/assets/images/favicon.svg' | relative_url }}">

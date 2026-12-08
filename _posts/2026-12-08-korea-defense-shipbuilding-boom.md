@@ -64,7 +64,7 @@ Three things went wrong at once. Deliveries of major export programmes, includin
 
 The share price did the rest. Hanwha Aerospace closed at ₩709,000 on 7 December, down about 25% for the year and 57% from its March intraday high of ₩1,655,000. If it does not recover by the end of December it will post its first annual decline in six years.
 
-Brokers cut target prices sharply — Samsung Securities to ₩1.0m from ₩1.36m, DB Securities to ₩1.15m from ₩1.5m, Hyundai Motor Securities to ₩990,000 — but almost all kept a buy rating. The argument is that the third quarter was a timing problem, not a demand problem: the order backlog is still about ₩35 trillion in land systems alone, K9 deliveries to Poland resumed in September, and more than 30 K9s and 20 Chunmoo launchers were expected to ship in the fourth quarter. On Korea Investment & Securities' numbers, the stock trades at about 12 times 2028 earnings.
+Brokers cut target prices sharply, as reported by Seoul Economic Daily on 30 October — Samsung Securities to ₩1.0m from ₩1.36m, DB Securities to ₩1.15m from ₩1.5m, Hyundai Motor Securities to ₩990,000 — and almost all kept a buy rating; that stance is those brokers', not this site's. The argument they make is that the third quarter was a timing problem, not a demand problem: the order backlog is still about ₩35 trillion in land systems alone, K9 deliveries to Poland resumed in September, and more than 30 K9s and 20 Chunmoo launchers were expected to ship in the fourth quarter. On Korea Investment & Securities' numbers, the stock trades at about 12 times 2028 earnings.
 
 New orders did keep coming in 2026, just not in size: a K9 contract with Spain's Indra in August, a €410m deal to supply 18 Chunmoo launchers to Croatia in September, and a prototype contract for the US Army's Mobile Tactical Cannon through its US unit.
 
@@ -130,7 +130,7 @@ The two industries have been valued very differently in 2026.
 
 **Shipbuilders** are being valued on backlog and on the US option. HD KSOE trades on the expectation that high-priced LNG and container orders keep converting into 15%+ margins through 2027, with MASGA as a free option. The risk is that shipbuilding is still cyclical: order prices peaked in 2024, the won has strengthened, and a slowdown in LNG investment would hit the order intake long before it hits revenue.
 
-**Hanwha Aerospace** has been de-rated from a growth stock to a cyclical defense contractor. At about 12 times 2028 earnings, the market is pricing in the delivery delays, the Daejeon outage and the risk that the Polish and Middle Eastern contracts slip again. The bull case is mechanical: deliveries resume, fixed costs are absorbed, and new orders — Romania, the third Polish K2 contract, UAE air defence — refill the backlog. The bear case is that the order pipeline has been "next year" for two years.
+**Hanwha Aerospace** has been de-rated from a growth stock to a cyclical defense contractor. At about 12 times 2028 earnings, the market is pricing in the delivery delays, the Daejeon outage and the risk that the Polish and Middle Eastern contracts slip again. The bull case made by brokers is mechanical: deliveries resume, fixed costs are absorbed, and new orders — Romania, the third Polish K2 contract, UAE air defence — refill the backlog. The bear case is that the order pipeline has been "next year" for two years. These are the arguments market participants are making, not forecasts by this site.
 
 ## Five things to watch in 2027
 

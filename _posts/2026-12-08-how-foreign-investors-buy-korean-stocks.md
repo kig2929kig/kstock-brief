@@ -17,6 +17,8 @@ For an investor outside Korea, the interesting question is not whether the marke
 
 This guide sets out each route with its real numbers, as of 8 December 2026. It is not a recommendation; it is a map of the plumbing.
 
+**Disclosure:** this article is independent research. It carries no affiliate, referral or sponsored links, and the author receives no payment, commission or sponsorship from any issuer, broker, fund provider or exchange mentioned below.
+
 <figure>
   <img src="{{ '/assets/images/korea-access-routes.png' | relative_url }}" alt="Four ways to own Korean equities compared by what you own, annual cost, setup time and what each is best for.">
   <figcaption>The four routes at a glance. ETFs and ADRs are bought from your existing brokerage account; a Korean account or an omnibus arrangement gets you the Seoul-listed shares themselves.</figcaption>
@@ -43,7 +45,7 @@ That concentration is the single most important fact for anyone choosing an acce
 
 ## Route 1: a US-listed Korea ETF
 
-This is the route most non-Korean investors use, and for small tickets it is usually the sensible one. Two funds matter.
+This is the route most non-Korean investors use, and it is the one small tickets usually take. Two funds matter.
 
 | Fund | EWY (iShares) | FLKR (Franklin) |
 | --- | --- | --- |
@@ -61,7 +63,7 @@ This is the route most non-Korean investors use, and for small tickets it is usu
 
 Both are single-country, large-cap funds. Neither gives you meaningful mid-cap exposure, and neither is diversified in any ordinary sense of the word.
 
-> **The fee debate is a distraction.** Paying 0.59% instead of 0.09% costs about half a percentage point a year. The KOSPI moved 5% or more in 37 sessions in 2026 through late October. Choose the vehicle for liquidity, tax location and the exposure you want; the expense ratio is a rounding error next to the concentration.
+> **The fee debate is a distraction.** Paying 0.59% instead of 0.09% costs about half a percentage point a year. The KOSPI moved 5% or more in 37 sessions in 2026 through late October. The vehicle is worth choosing for liquidity, tax location and the exposure you want; the expense ratio is a rounding error next to the concentration.
 
 ## Route 2: Korean ADRs
 
@@ -138,12 +140,12 @@ Fees are the least interesting part. Taxes and currency are where the money goes
 
 Two details catch people out. First, the 15% treaty rate is **not automatic**: you must lodge a certificate of residence from your home tax authority with the broker or custodian before the dividend is paid, or you are withheld at 22% and have to claim a refund. Second, if your stake is large enough that the 25% test fails, the fallback is the lesser of 10% of gross proceeds or 20% of the gain, plus a local surtax — a different calculation entirely.
 
-## Which route fits which investor
+## What each route implies for different investors
 
-- **A US-based investor with a few thousand dollars** is best served by EWY or FLKR. The tax treatment is familiar, the ticket is small, and the fund does the custody work.
-- **An investor who wants one Korean company, not the index** can use an ADR if one exists — SKHY for memory, KB or SHG for banks — and accept the ratio and liquidity quirks.
-- **A foreigner living in Korea** should open a local account. It is cheaper, gives access to local ETFs and KOSDAQ, and avoids depositary layers.
-- **A larger or more active investor** who wants the full universe should look at a non-resident account or an omnibus arrangement, and should start the paperwork weeks before they want to trade.
+- **For a US-based investor with a few thousand dollars**, EWY or FLKR is the usual vehicle: the tax treatment is familiar, the ticket size works, and the fund does the custody work. The trade-off is 0.09%–0.59% a year plus single-country concentration.
+- **An investor who wants one Korean company rather than the index** has the option of an ADR where one is listed — SKHY for memory, KB or SHG for banks — with the ratio and liquidity quirks that come with it.
+- **A foreigner living in Korea** has the option of a local account, which is cheaper, gives access to local ETFs and KOSDAQ, and avoids the depositary layer.
+- **A larger or more active investor** who wants the full universe faces a non-resident account or an omnibus arrangement, and the paperwork tends to take weeks, so it is worth starting well before any trade.
 
 ## Five things that surprise first-time Korea investors
 
@@ -155,7 +157,7 @@ Two details catch people out. First, the 15% treaty rate is **not automatic**: y
 
 ## The bottom line
 
-There is no single "buy Korea" decision. There is a choice between an index that is 44% two memory companies, a short list of ADRs that excludes the most important company in the market, and a direct account that takes weeks to open but owns the shares themselves. Pick the route that matches the exposure and the paperwork you are willing to do — and price in the tax and the currency before you compare it with anything else.
+There is no single "buy Korea" decision. There is a choice between an index that is 44% two memory companies, a short list of ADRs that excludes the most important company in the market, and a direct account that takes weeks to open but owns the shares themselves. Which route fits depends on the exposure and the paperwork you are willing to take on — and the tax and the currency deserve to be priced in before any comparison with another market.
 
 ## Sources
 

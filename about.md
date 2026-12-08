@@ -18,7 +18,7 @@ It exists because most English coverage of Korea arrives in two flavours — a b
 
 ## What we do not do
 
-We do not give investment advice, price targets, or "buy" lists. Nothing on this site is a recommendation, an offer, or a solicitation. See the full [disclaimer]({{ '/disclaimer/' | relative_url }}).
+We do not give investment advice, our own price targets, or "buy" lists. Nothing on this site is a recommendation, an offer, or a solicitation. Where an article quotes a broker's target price, it says so. See the full [disclaimer]({{ '/disclaimer/' | relative_url }}).
 
 ## How the site is made
 

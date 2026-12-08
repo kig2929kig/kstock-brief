@@ -26,7 +26,19 @@ Past performance does not predict future results. Equity markets, and the Korean
 
 ## Third-party links and advertising
 
-This site links to third-party websites and documents. We do not control them and are not responsible for their content or accuracy. K-Stock Brief displays advertising served by Google AdSense; advertising does not influence editorial content, and advertisers do not review articles before publication. Google may use cookies to serve ads based on a user's prior visits; you can learn about and opt out of personalised advertising in [Google's Ads Settings](https://adssettings.google.com/).
+This site links to third-party websites and documents. We do not control them and are not responsible for their content or accuracy. K-Stock Brief displays advertising served by Google AdSense; advertising does not influence editorial content, and advertisers do not review articles before publication. Google may use cookies to serve ads based on a user's prior visits. The [Privacy Policy]({{ '/privacy/' | relative_url }}) explains what is processed, and you can opt out of personalised advertising in [Google's Ads Settings](https://adssettings.google.com/).
+
+## Positions and interests
+
+K-Stock Brief does not manage money, and it publishes no model portfolios, "buy" lists or price targets of its own: where a price target appears in an article, it is quoted from a broker or research house and attributed in the text. There are no affiliate, referral, referral-code or sponsored links on this site, and no issuer, broker, fund provider or exchange pays for coverage here or sees an article before publication.
+
+## Privacy and cookies
+
+Reading K-Stock Brief requires no account, and the site sets no cookies of its own. Advertising is served by Google, which uses cookies to serve ads based on your prior visits to this site or other sites, and to its partners' sites. You can opt out of personalised advertising in [Google's Ads Settings](https://adssettings.google.com/) or at [aboutads.info](https://www.aboutads.info/choices/). What is processed, on what legal basis, and how to exercise your rights are set out in the [Privacy Policy]({{ '/privacy/' | relative_url }}), which is written to cover the GDPR, UK PECR, the CCPA/CPRA and the Korean PIPA.
+
+## Corrections
+
+If something on this site is wrong, write to **kig2929kig@gmail.com** with the article and the figure. Corrections are made in the article itself, and the "figures checked" line at the top is updated when they are. Where a figure came from a secondary report and a primary source shows something different, the primary source is used.
 
 ## No client relationship
 
