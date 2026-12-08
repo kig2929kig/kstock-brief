@@ -40,7 +40,7 @@ This site carries Google AdSense. Third-party vendors, including Google, use coo
 
 Users may opt out of personalised advertising by visiting [Google Ads Settings](https://adssettings.google.com/), or opt out of a third-party vendor's use of cookies for personalised advertising by visiting [www.aboutads.info](https://www.aboutads.info/choices/).
 
-For details of how Google uses data when you use partner sites and apps, see [How Google uses information from sites or apps that use our services](https://policies.google.com/technologies/partner-sites). The partners that may receive data through Google's advertising products are listed at [Google's ad technology providers](https://support.google.com/publisherpolicies/answer/9012903).
+For details of how Google uses data when you use partner sites and apps, see [How Google uses information from sites or apps that use our services](https://policies.google.com/technologies/partner-sites). The partners that may receive data through Google's advertising products are listed at [Google's ad technology providers](https://support.google.com/adsense/answer/9012903).
 
 If you are in the European Economic Area, the United Kingdom or Switzerland, personalised advertising requires your consent. Where a consent message is presented on this site, it appears before any personalised advertising cookie is set, and you can change or withdraw your choice at any time through the "Privacy settings" or "Manage options" link in that message. Declining personalised advertising does not reduce the number of ads you see; it makes them non-personalised.
 
