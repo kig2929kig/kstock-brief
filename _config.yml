@@ -1,0 +1,72 @@
+# -----------------------------------------------------------------------------
+# K-Stock Brief — Jekyll configuration
+# English-language site on Korean equities, KOSPI and K-industries.
+# Deployed to https://kig2929kig.github.io/kstock-brief/
+# -----------------------------------------------------------------------------
+
+title: "K-Stock Brief"
+subtitle: "Clear English Insights on Korean Stocks, KOSPI & K-Industries"
+tagline: "Clear English Insights on Korean Stocks, KOSPI & K-Industries"
+description: "Independent, plain-English research on Korean equities: how the KOSPI is built, the Samsung–SK hynix memory duopoly, K-defense and shipbuilding, Korea ETFs and the routes foreign investors actually use."
+url: "https://kig2929kig.github.io"
+baseurl: "/kstock-brief"
+repository: "kig2929kig/kstock-brief"
+
+lang: en
+timezone: Asia/Seoul
+date_format: "%B %-d, %Y"
+
+author:
+  name: "K-Stock Brief"
+  bio: "An English-language brief on Korean equities, written from Seoul and updated with primary sources."
+
+# SEO / feed / sitemap
+twitter:
+  card: summary_large_image
+
+social:
+  name: "K-Stock Brief"
+
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+  - jekyll-feed
+
+feed:
+  path: feed.xml
+  posts_limit: 20
+
+# Site-wide AdSense client (also used inside _includes/head/custom.html)
+adsense_client: "ca-pub-4538805184582747"
+
+# Build
+markdown: kramdown
+highlighter: rouge
+kramdown:
+  input: GFM
+  hard_wrap: false
+  syntax_highlighter: rouge
+  footnote_nr: 1
+permalink: "/:categories/:title/"
+
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+      author: "K-Stock Brief"
+  - scope:
+      path: ""
+      type: pages
+    values:
+      layout: page
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - scripts
+  - vendor
+  - node_modules
+  - .bundle

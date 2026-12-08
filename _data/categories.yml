@@ -1,0 +1,16 @@
+- name: Market Basics
+  slug: market-basics
+  url: /market-basics/
+  blurb: How the KOSPI is built, who owns it, how foreigners get in, and what a trade really costs.
+- name: Semiconductors
+  slug: semiconductors
+  url: /semiconductors/
+  blurb: Samsung Electronics, SK hynix and the memory cycle that now moves the whole index.
+- name: K-Industries
+  slug: k-industries
+  url: /k-industries/
+  blurb: Defense, shipbuilding and the export industries that carry the next leg of the Korea story.
+- name: ETFs
+  slug: etfs
+  url: /etfs/
+  blurb: EWY, FLKR and the practical mechanics of owning Korea from a foreign brokerage account.

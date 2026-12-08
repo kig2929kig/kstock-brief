@@ -1,0 +1,34 @@
+<div class="page">
+  <header class="page-header wrap-narrow">
+    <p class="eyebrow">Section</p>
+    <h1>{{ page.title }}</h1>
+    {% if page.description %}<p class="standfirst">{{ page.description }}</p>{% endif %}
+  </header>
+
+  <div class="wrap">
+    <ul class="post-list">
+      {% assign section_posts = site.categories[page.category] %}
+      {% for post in section_posts %}
+      <li class="post-list-item">
+        <a href="{{ post.url | relative_url }}">
+          <div class="post-list-meta">
+            <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%b %-d, %Y" }}</time>
+            {% if post.reading_time %}<span>{{ post.reading_time }} min read</span>{% endif %}
+          </div>
+          <h2>{{ post.title }}</h2>
+          <p>{{ post.description }}</p>
+          {% if post.tags.size > 0 %}
+          <div class="post-list-tags">
+            {% for tag in post.tags limit: 4 %}<span class="tag">{{ tag }}</span>{% endfor %}
+          </div>
+          {% endif %}
+        </a>
+      </li>
+      {% endfor %}
+    </ul>
+  </div>
+
+  <div class="wrap-narrow section-footer">
+    <p>Every article states the date its figures were checked and links to its primary sources. <a href="{{ '/about/' | relative_url }}">How this site is written</a>.</p>
+  </div>
+</div>

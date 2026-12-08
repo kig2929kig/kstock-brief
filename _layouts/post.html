@@ -1,0 +1,52 @@
+<article class="post">
+  <header class="post-header wrap-narrow">
+    <div class="post-kicker">
+      {% for category in page.categories %}
+        {% assign section = site.data.categories | where: "name", category | first %}
+        {% if section %}
+          <a class="pill" href="{{ section.url | relative_url }}">{{ category }}</a>
+        {% else %}
+          <span class="pill">{{ category }}</span>
+        {% endif %}
+      {% endfor %}
+      <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%B %-d, %Y" }}</time>
+    </div>
+    <h1>{{ page.title }}</h1>
+    {% if page.description %}<p class="standfirst">{{ page.description }}</p>{% endif %}
+    <p class="byline">By {{ page.author | default: site.author.name }}
+      {% if page.reading_time %} &middot; {{ page.reading_time }} min read{% endif %}
+      {% if page.updated %} &middot; Figures checked {{ page.updated | date: "%B %-d, %Y" }}{% endif %}
+    </p>
+  </header>
+
+  <div class="post-body wrap-narrow">
+    {{ content }}
+
+    <div class="post-disclaimer" role="note">
+      <h2>Not financial advice</h2>
+      <p>This article is for information and education only. It is not a recommendation, offer or solicitation to buy or sell any security, fund or depositary receipt, and it does not take your circumstances into account. Figures are as stated in the sources below and can change quickly. Do your own research and, where appropriate, consult a licensed adviser. See the full <a href="{{ '/disclaimer/' | relative_url }}">disclaimer</a>.</p>
+    </div>
+
+    {% if page.tags.size > 0 %}
+    <div class="post-tags">
+      <span>Filed under</span>
+      {% for tag in page.tags %}<span class="tag">{{ tag }}</span>{% endfor %}
+    </div>
+    {% endif %}
+  </div>
+
+  <nav class="post-nav wrap-narrow" aria-label="More briefs">
+    {% if page.previous %}
+      <a class="post-nav-item" href="{{ page.previous.url | relative_url }}">
+        <span>Previous</span>
+        <strong>{{ page.previous.title }}</strong>
+      </a>
+    {% endif %}
+    {% if page.next %}
+      <a class="post-nav-item post-nav-next" href="{{ page.next.url | relative_url }}">
+        <span>Next</span>
+        <strong>{{ page.next.title }}</strong>
+      </a>
+    {% endif %}
+  </nav>
+</article>

@@ -1,0 +1,31 @@
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div class="footer-brand">
+      <strong>K-Stock Brief</strong>
+      <p>{{ site.subtitle }}</p>
+      <p class="footer-note">Written and maintained from Seoul. Facts are checked against company filings, exchange data and primary sources, and each article states the date its figures were verified.</p>
+    </div>
+    <div class="footer-links">
+      <h2>Sections</h2>
+      <ul>
+        <li><a href="{{ '/market-basics/' | relative_url }}">Market Basics</a></li>
+        <li><a href="{{ '/semiconductors/' | relative_url }}">Semiconductors</a></li>
+        <li><a href="{{ '/k-industries/' | relative_url }}">K-Industries</a></li>
+        <li><a href="{{ '/etfs/' | relative_url }}">ETFs</a></li>
+      </ul>
+    </div>
+    <div class="footer-links">
+      <h2>The site</h2>
+      <ul>
+        <li><a href="{{ '/about/' | relative_url }}">About</a></li>
+        <li><a href="{{ '/disclaimer/' | relative_url }}">Disclaimer</a></li>
+        <li><a href="{{ '/feed.xml' | relative_url }}">RSS feed</a></li>
+        <li><a href="{{ '/sitemap.xml' | relative_url }}">Sitemap</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap footer-legal">
+    <p><strong>Not financial advice.</strong> K-Stock Brief is for information and education only. Nothing here is a recommendation to buy or sell any security. Markets can fall as well as rise, past performance does not predict future results, and foreign-exchange moves can wipe out gains. Do your own research and consult a licensed adviser.</p>
+    <p class="copyright">&copy; {{ site.time | date: "%Y" }} K-Stock Brief. All rights reserved.</p>
+  </div>
+</footer>
