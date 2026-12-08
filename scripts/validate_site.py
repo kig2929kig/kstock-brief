@@ -219,8 +219,12 @@ def main() -> int:
             err(f"{image.name}: not a readable image ({exc})")
 
     # -------------------------------------------------------------- workflow
-    try:
-        workflow = yaml.safe_load((ROOT / ".github/workflows/pages.yml").read_text())
+    workflow_path = ROOT / ".github/workflows/pages.yml"
+    if not workflow_path.exists():
+        warn("pages.yml: no Actions workflow in the repo (branch build is used)")
+    else:
+      try:
+        workflow = yaml.safe_load(workflow_path.read_text())
         jobs = workflow.get("jobs", {})
         if "build" not in jobs or "deploy" not in jobs:
             err("pages.yml: needs build and deploy jobs")
@@ -230,7 +234,7 @@ def main() -> int:
                        "actions/upload-pages-artifact@v3"):
             if action not in actions:
                 err(f"pages.yml: missing {action}")
-    except Exception as exc:
+      except Exception as exc:
         err(f"pages.yml: cannot parse ({exc})")
 
     ads = (ROOT / "ads.txt").read_text().strip().splitlines()
