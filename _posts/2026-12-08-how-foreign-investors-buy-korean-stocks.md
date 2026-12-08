@@ -96,7 +96,7 @@ A few practical warnings:
 
 This is the only route that gives you the Seoul-listed shares themselves — every stock, every local ETF, your own name on the register — and it is the one with the most paperwork.
 
-Korea removed the biggest formal barrier on 14 December 2023, when the Financial Services Commission abolished the foreign-investor pre-registration system. The old Investment Registration Certificate is gone; individual foreigners are now identified by passport number, and companies by their Legal Entity Identifier. Your broker runs its own know-your-customer checks instead.
+Korea removed the biggest formal barrier on 14 December 2023, when the Financial Services Commission abolished the foreign-investor pre-registration system. New investors no longer need an Investment Registration Certificate — numbers already issued still work — and individual foreigners are now identified by passport number, companies by their Legal Entity Identifier. Your broker runs its own know-your-customer checks instead.
 
 That moved the obstacle rather than removing it. Korean brokers' onboarding is built for residents: an Alien Registration Card, a Korean mobile number in your name, and a Korean bank account for settlement. Kiwoom Securities states plainly that non-resident foreigners cannot open an account, and no one can open one by proxy. A foreigner living in Korea can usually open an account at a branch with an ARC and passport — Kiwoom, Samsung Securities, Korea Investment & Securities, Mirae Asset and IBK all do this, and several have English modes in their apps.
 

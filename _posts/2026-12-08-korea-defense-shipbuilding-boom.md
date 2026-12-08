@@ -109,7 +109,7 @@ The reason Korean shipbuilding has re-rated is not only LNG carriers. It is the 
 
 Under the "Make American Shipbuilding Great Again" initiative, Korea has committed **$150bn** to US shipbuilding. In August 2026, President Trump signed a memorandum that could temporarily allow foreign shipbuilders to construct the first two vessels of certain US naval programmes in their home countries — provided the company simultaneously builds a new US shipyard or buys a majority stake in an existing one. That removed a barrier that had stood for decades.
 
-The early business is maintenance, not construction. Korean yards won three US Navy maintenance, repair and overhaul (MRO) contracts in 2026, against five in all of 2025:
+The early business is maintenance, not construction. Korean yards had won three US Navy maintenance, repair and overhaul (MRO) contracts in the first four months of 2026, against five in all of 2025:
 
 - **Hanwha Ocean** became the first Korean company to overhaul a US Navy ship and has won two MRO contracts this year, at its Busan and Jinhae yards.
 - **HD Hyundai Heavy Industries** completed work on the USNS Cesar Chavez and docked the 41,000-ton USNS Richard E. Byrd in April for maintenance on about 100 items.
