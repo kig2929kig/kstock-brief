@@ -34,7 +34,7 @@ Korea is not a broad, diversified market. It is a large, narrow one, and its ben
 | From the record | −41.5% |
 | Market value | about $3.2tn over 825 companies |
 | Samsung Electronics weight | 28.7% |
-| Top ten weight | 62% |
+| Top ten weight | 61% |
 
 That concentration is the single most important fact for anyone choosing an access route. Samsung Electronics alone is more than a quarter of the index; Samsung plus SK hynix plus their listed affiliates were 61.7% of the KOSPI at the June peak. A "Korea fund" is, to a first approximation, a memory-semiconductor fund with a financials and industrials sleeve attached.
 
