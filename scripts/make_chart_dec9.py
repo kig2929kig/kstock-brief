@@ -181,21 +181,19 @@ def chart_dec9() -> Path:
     # ------------------------------------------------------------- footer
     ax.plot([0.032, 0.968], [0.212, 0.212], color=LINE, linewidth=1)
     ax.text(0.032, 0.190,
-            "Contribution = each stock's share of KOSPI market value at the 8 December close multiplied by its 9 December price move; "
-            "for a market-value-weighted index that is the move it contributed, to two decimals.",
-            fontsize=9.0, color=MUTED, va="top")
-    ax.text(0.032, 0.144,
-            "Sources: Korea Exchange closing data via Yonhap News Agency (9 Dec 2026); KOSPULSE weights from Korea Exchange statistics "
-            "(8 Dec 2026 close); foreign net selling by stock, Korea Exchange via Financial News (9 Dec 2026); trading value and breadth, "
-            "Korea Exchange via Yonhap and News1 (9 Dec 2026).",
-            fontsize=9.0, color=MUTED, va="top")
-    ax.text(0.032, 0.092,
-            "The 823 figure counts KOSPI constituents other than Samsung Electronics and SK hynix. The breadth figures are the exchange's "
-            "own counts and include preferred shares, REITs and depositary receipts, which is why they sum to more than 825.",
-            fontsize=9.0, color=MUTED, va="top")
-    ax.text(0.032, 0.040,
-            "For information only. Not investment advice.", fontsize=9.0, color=MUTED,
-            va="top")
+            "Contribution = each stock's share of KOSPI market value at the 8 December close multiplied by its 9 December move;\n"
+            "for a market-value-weighted index, that is the move it contributed, to two decimals.",
+            fontsize=9.0, color=MUTED, va="top", linespacing=1.6)
+    ax.text(0.032, 0.136,
+            "Sources: Korea Exchange closing data via Yonhap (9 Dec 2026); KOSPULSE weights from Korea Exchange statistics\n"
+            "(8 Dec 2026 close); foreign net selling by stock, Korea Exchange via Financial News; trading value and breadth\n"
+            "from Yonhap and News1 (9 Dec 2026).",
+            fontsize=9.0, color=MUTED, va="top", linespacing=1.6)
+    ax.text(0.032, 0.058,
+            "The 823 figure counts KOSPI constituents other than Samsung Electronics and SK hynix; breadth figures are the exchange's\n"
+            "own counts and include preferred shares, REITs and depositary receipts, which is why they sum to more than 825.\n"
+            "For information only. Not investment advice.",
+            fontsize=9.0, color=MUTED, va="top", linespacing=1.6)
 
     path = OUT / "kospi-9-dec-2026-two-stocks.png"
     fig.savefig(path, bbox_inches="tight", pad_inches=0.18)
