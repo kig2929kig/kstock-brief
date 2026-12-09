@@ -217,6 +217,13 @@ p { margin: 0 0 1.1em; }
 .standfirst { font-size: 1.12rem; color: var(--ink-soft); margin: 0 0 18px; }
 .byline { font-size: 0.82rem; color: var(--muted); margin: 0; }
 
+.post-disclosure {
+  margin: 16px 0 0; padding: 11px 15px; background: var(--paper-alt);
+  border-left: 3px solid var(--line-strong); border-radius: 0 4px 4px 0;
+  font-size: 0.78rem; line-height: 1.55; color: var(--ink-soft);
+}
+.post-disclosure strong { color: var(--ink); }
+
 .post-body { padding: 38px 0 8px; font-size: 1.02rem; }
 .post-body > p:first-of-type { font-size: 1.06rem; }
 

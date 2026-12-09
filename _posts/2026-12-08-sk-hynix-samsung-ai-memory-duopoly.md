@@ -13,7 +13,7 @@ image_alt: "Chart of the KOSPI's 2026 monthly path from 4,214 to a 9,114 record 
 
 On 29 October 2026, Samsung Electronics reported quarterly operating profit of ₩107.4 trillion. It was the first technology company anywhere to earn more than ₩100 trillion in a quarter. A day earlier, SK hynix had reported ₩83.3 trillion at an 80% operating margin, also a record.
 
-Combined, the two Korean memory makers earned about ₩190 trillion — roughly $145bn — in three months. Six weeks earlier, the KOSPI had been 39% below the record it set in June. Both facts are true, and together they explain more about Korean equities than any forecast.
+Combined, the two Korean memory makers earned about ₩190 trillion — roughly $145bn — in three months. Two weeks earlier, on 15 October, the KOSPI had closed 39% below the record it set in June. Both facts are true, and together they explain more about Korean equities than any forecast.
 
 This is the structure behind those numbers: what high-bandwidth memory (HBM) actually is, why two companies dominate it, how Samsung and SK hynix differ, and why a market that owns them reported record profits on the way down.
 
@@ -140,5 +140,6 @@ Korea's benchmark index has become a leveraged bet on AI memory, run through two
   <li>MK, <a href="https://www.mk.co.kr/en/business/11968481">Samsung reclaims the DRAM crown</a>, 22 February 2026 (Omdia Q4 2025 DRAM revenue shares; server DRAM price rises; HBM4 price around $700).</li>
   <li>Seoul Economic Daily, <a href="https://en.sedaily.com/market/2026/06/23/kospi-plunges-10-percent-on-chip-concentration-leverage">KOSPI plunges 10% on chip concentration</a>, 23 June 2026 (record decline, circuit breaker, flows, 61.7% top-four weight, stock moves).</li>
   <li>Korea JoongAng Daily, <a href="https://www.koreajoongangdaily.com/business/kospi-posts-record-plunge-as-ai-rally-cracks/12737210">Kospi posts record one-day plunge</a>, 23 June 2026 (NPS rebalancing, Fed expectations, tax proposal, SK hynix overtaking Samsung).</li>
+  <li>Korea Exchange, KOSPI daily closing levels: record 9,114.55 on 22 June 2026; 5,554.22 on 15 October 2026 (−39.1% from the record); 5,328.41 on 8 December 2026.</li>
   <li>iShares, <a href="https://www.ishares.com/us/products/239681/ewy/latest-holdings.csv">EWY holdings</a>, 7 December 2026 (SK hynix 23.24%, Samsung 20.47%); <a href="https://tickerstat.com/indices/kospi">TickerStat</a>, 8 December 2026 (KOSPI 5,328.41; Samsung 28.7% of index).</li>
 </ul>

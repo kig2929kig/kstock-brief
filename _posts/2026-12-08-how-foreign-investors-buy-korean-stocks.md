@@ -17,8 +17,6 @@ For an investor outside Korea, the interesting question is not whether the marke
 
 This guide sets out each route with its real numbers, as of 8 December 2026. It is not a recommendation; it is a map of the plumbing.
 
-**Disclosure:** this article is independent research. It carries no affiliate, referral or sponsored links, and the author receives no payment, commission or sponsorship from any issuer, broker, fund provider or exchange mentioned below.
-
 <figure>
   <img src="{{ '/assets/images/korea-access-routes.png' | relative_url }}" alt="Four ways to own Korean equities compared by what you own, annual cost, setup time and what each is best for.">
   <figcaption>The four routes at a glance. ETFs and ADRs are bought from your existing brokerage account; a Korean account or an omnibus arrangement gets you the Seoul-listed shares themselves.</figcaption>
