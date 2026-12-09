@@ -109,9 +109,9 @@ The index bottomed at 4,697.51 on 25 November, then rallied 17% in six sessions 
 | DRAM position | 38% share, commodity-heavy | 25% share, HBM-heavy |
 | Margin profile | 55% group, ~77% memory | 80% |
 | Main risk | Commodity DRAM prices, CXMT, foundry losses | Customer concentration, HBM qualification, peak-cycle pricing |
-| Index weight | 28.4% of the KOSPI; 20.5% of EWY | 23.2% of EWY (largest holding) |
+| Index weight | 28.4% of the KOSPI, all listed shares (TickerStat, 8 Dec 2026); 20.5% of EWY | 23.2% of EWY (largest holding) |
 
-The distinction matters for anyone buying Korea through a fund. EWY's largest two positions were SK hynix (23.2%) and Samsung (20.5%) on 7 December — 43.7% of the fund in two companies that sell into the same capital-expenditure cycle. You are not diversification-buying Korea; you are buying the duopoly with a side of Korean banks.
+The distinction matters for anyone buying Korea through a fund. EWY's largest two positions were SK hynix (23.2%) and Samsung (20.5%) on 7 December — 43.7% of the fund in two companies that sell into the same capital-expenditure cycle. You are not diversification-buying Korea; you are buying the duopoly with a side of Korean banks. The 28.4% above counts preferred as well as common shares; the index's common-share weight is 25.0%, with 2.8% more in preferred stock (see <a href="{{ '/market-basics/kospi-9-december-2026-two-stocks/' | relative_url }}">our 9 December market brief</a>).
 
 ## What to watch in 2027
 
@@ -141,5 +141,5 @@ Korea's benchmark index has become a leveraged bet on AI memory, run through two
   <li>Seoul Economic Daily, <a href="https://en.sedaily.com/market/2026/06/23/kospi-plunges-10-percent-on-chip-concentration-leverage">KOSPI plunges 10% on chip concentration</a>, 23 June 2026 (record decline, circuit breaker, flows, 61.7% top-four weight, stock moves).</li>
   <li>Korea JoongAng Daily, <a href="https://www.koreajoongangdaily.com/business/kospi-posts-record-plunge-as-ai-rally-cracks/12737210">Kospi posts record one-day plunge</a>, 23 June 2026 (NPS rebalancing, Fed expectations, tax proposal, SK hynix overtaking Samsung).</li>
   <li>Korea Exchange, KOSPI daily closing levels: record 9,114.55 on 22 June 2026; 5,554.22 on 15 October 2026 (−39.1% from the record); 5,328.41 on 8 December 2026.</li>
-  <li>iShares, <a href="https://www.ishares.com/us/products/239681/ewy/latest-holdings.csv">EWY holdings</a>, 7 December 2026 (SK hynix 23.24%, Samsung 20.47%); <a href="https://tickerstat.com/indices/kospi">TickerStat</a>, 8 December 2026 (KOSPI 5,328.41; Samsung 28.4% of index).</li>
+  <li>iShares, <a href="https://www.ishares.com/us/products/239681/ewy/latest-holdings.csv">EWY holdings</a>, 7 December 2026 (SK hynix 23.24%, Samsung 20.47%); <a href="https://tickerstat.com/indices/kospi">TickerStat</a>, 8 December 2026 (KOSPI 5,328.41; Samsung 28.4% of market value counting all listed shares, preferred included; the index's common-share weight is 25.0% plus 2.8% in preferred).</li>
 </ul>
