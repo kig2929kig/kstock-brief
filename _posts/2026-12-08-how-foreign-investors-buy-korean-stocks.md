@@ -33,7 +33,7 @@ Korea is not a broad, diversified market. It is a large, narrow one, and its ben
 | Record close | 9,114.55 (22 Jun 2026) |
 | From the record | −41.5% |
 | Market value | about $3.2tn over 825 companies |
-| Samsung Electronics weight | 28.7% |
+| Samsung Electronics weight | 28.4% |
 | Top ten weight | 61% |
 
 That concentration is the single most important fact for anyone choosing an access route. Samsung Electronics alone is more than a quarter of the index; Samsung plus SK hynix plus their listed affiliates were 61.7% of the KOSPI at the June peak. A "Korea fund" is, to a first approximation, a memory-semiconductor fund with a financials and industrials sleeve attached.
@@ -162,7 +162,7 @@ There is no single "buy Korea" decision. There is a choice between an index that
 <ul class="sources">
   <li>iShares, <a href="https://www.ishares.com/us/products/239681/ishares-msci-south-korea-etf">EWY product page</a> and <a href="https://www.ishares.com/us/products/239681/ewy/latest-holdings.csv">holdings file</a>, 7 December 2026 (NAV $144.54, net assets $21.09bn, 0.59% fee, SK hynix 23.24%, Samsung 20.47%).</li>
   <li>Franklin Templeton, FLKR fund page via <a href="https://markets.ft.com/data/etfs/tearsheet/summary?s=FLKR%3APCQ%3AUSD">FT.com</a>, 30 November 2026 (net assets $1.72bn, 0.09% fee); <a href="https://finance.yahoo.com/quote/FLKR/">Yahoo Finance</a>, 8 December 2026 (price $48.10, 2026 total return +54.19%).</li>
-  <li>Korea Exchange and Bank of Korea ECOS month-end closes; <a href="https://tickerstat.com/indices/kospi">TickerStat KOSPI page</a>, 8 December 2026 (5,328.41; +26.4% year to date; $3.2tn; 825 companies; Samsung 28.7%).</li>
+  <li>Korea Exchange and Bank of Korea ECOS month-end closes; <a href="https://tickerstat.com/indices/kospi">TickerStat KOSPI page</a>, 8 December 2026 (5,328.41; +26.4% year to date; $3.2tn; 825 companies; Samsung 28.4%).</li>
   <li>Yonhap Infomax, <a href="https://en.infomaxai.com/news/articleView.html?idxno=151522">KOSPI closes above 5,500</a>, 3 December 2026; Kukmin Daily, <a href="https://www.kmib.co.kr/en/article/20261203502081">foreign net buying of ₩6.8tn over five sessions</a>, 3 December 2026.</li>
   <li>SEC Form 20-F cover pages for fiscal 2025 (filed April 2026) for KB, Shinhan, Woori, POSCO Holdings, KEPCO, SK Telecom, KT and LG Display; SK hynix prospectus dated 9 July 2026 (SKHY, 10 ADRs per share, 177.9m depositary shares at $149). Ratios compiled at <a href="https://thegatbull.com/korea-nyse-adr-list-share-ratios/">TheGatBull</a>, 11 November 2026.</li>
   <li>Seoul Market Brief, <a href="https://seoulmarketbrief.com/korean-stocks-on-us-exchanges-adr/">Korean ADRs: which Korean stocks trade on NYSE and Nasdaq</a>, 16 October 2026 (Samsung GDR restrictions; eleven confirmed ADRs).</li>

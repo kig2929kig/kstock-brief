@@ -152,7 +152,7 @@ The ranking is clear on visible costs: FLKR is the cheapest wrapper, EWY the mos
 
 ## 7. What none of the three solves
 
-**Concentration.** Two companies are 44% of EWY and 41% of FLKR. Samsung Electronics alone is 28.7% of the KOSPI. Samsung Biologics and Celltrion are not in the value-up index, though both are among Korea's largest listed companies. No access route diversifies a market that is not diversified.
+**Concentration.** Two companies are 44% of EWY and 41% of FLKR. Samsung Electronics alone is 28.4% of the KOSPI. Samsung Biologics and Celltrion are not in the value-up index, though both are among Korea's largest listed companies. No access route diversifies a market that is not diversified.
 
 **Cyclicality.** EWY's 52-week range ran from $88.85 to $218.02. FLKR's ran from $29.69 to $72.49. Those ranges reflect a market that more than doubled and then fell 41% inside the same year, not a difference between the funds.
 
