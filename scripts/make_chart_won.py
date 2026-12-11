@@ -2,8 +2,8 @@
 """Generate the infographic for the won and exporters brief (11 December 2026).
 
 Every figure is the one cited in the article:
-  - quarterly average USD/KRW, from the exchange-rate rows of iM Securities'
-    Korea Electric Power model (13 November 2026): 1Q25 1,452, 2Q25 1,399,
+  - quarterly average USD/KRW, from the exchange-rate rows of Hana
+    Securities' KEPCO model (13 November 2026): 1Q25 1,452, 2Q25 1,399,
     3Q25 1,387, 4Q25 1,449, 1Q26 1,466, 2Q26 1,501, 3Q26 1,418, 4Q26F 1,350
   - the KOSPI's 2026 return in won (4,214.17 to 5,351.09) and in dollars
     (the same index translated at the Bank of Korea's end-2025 rate of
@@ -216,7 +216,7 @@ def make_chart() -> Path:
     hax.text(
         0.026,
         0.152,
-        "Quarterly averages are the exchange-rate rows of iM Securities' Korea Electric Power model (13 November 2026); *4Q26 is its assumption. The dollar return is the KOSPI's won return",
+        "Quarterly averages are the exchange-rate rows of Hana Securities' KEPCO model (2026-11-13); *4Q26 is its assumption. The dollar return is the KOSPI's won return",
         fontsize=8.8,
         color=MUTED,
         va="top",
