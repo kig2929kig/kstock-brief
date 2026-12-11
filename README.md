@@ -79,6 +79,11 @@ python3 scripts/make_charts.py   # needs matplotlib and Pillow
 Outputs `assets/images/korea-access-routes.png`, `korea-memory-duopoly.png` and
 `korea-defense-shipbuilding.png`. Edit the data in the script, not the PNG.
 
+The later briefs have their own one-off scripts, each with the figures it draws and the
+sources for them written at the top: `make_chart_dec9.py`, `make_chart_battery.py`,
+`make_chart_won.py` and `make_chart_sidecar.py` (12 December 2026, the sidecar and circuit
+breaker infographic).
+
 ## Validation
 
 ```bash
