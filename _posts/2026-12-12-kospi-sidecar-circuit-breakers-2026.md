@@ -1,7 +1,7 @@
 ---
 title: "The KOSPI fell 5.36% on 11 December. The sidecar's brake is five minutes."
 description: "Why a sell sidecar stopped program selling at 9:07, what it leaves running, how Korea's three-stage circuit breaker differs, and the flow a dollar investor reads. Figures checked 12 December 2026."
-date: 2026-12-12 08:20:00 +0900
+date: 2026-12-12 07:00:00 +0900
 categories: [Market Basics]
 tags: [KOSPI, sidecar, circuit breaker, program trading, foreign investors, Korea Exchange, market structure, KOSDAQ]
 permalink: /market-basics/kospi-sidecar-circuit-breakers-2026/
