@@ -163,7 +163,7 @@ For a holder who is in the stock for the business rather than the dividend, none
 
 A foreign holder who wants Korean dividend exposure without a Korean account usually owns a US-listed fund. Those funds have their own December calendar, and it has nothing to do with 28 December.
 
-EWY, the iShares MSCI South Korea ETF, distributes once a year. iShares' published distribution calendar has the 2026 distribution going ex on 15 December and paying on 18 December; as of 12 December the amount had not been declared. Last year's payment was $2.037071 per share, with an ex-date of 16 December 2025 and a payment date of 19 December 2025. The fund held 75 stocks and $20.8bn of net assets on 11 December 2026, with an expense ratio of 0.59%.
+EWY, the iShares MSCI South Korea ETF, distributes once a year. iShares' published distribution calendar has the 2026 distribution going ex on 15 December and paying on 18 December; as of 12 December the amount had not been declared. Last year's payment was $2.037071 per share, with an ex-date of 16 December 2025 and a payment date of 19 December 2025. The fund held 75 stocks (10 December) and $20.8bn of net assets (11 December), with an expense ratio of 0.59%.
 
 FLKR, the Franklin FTSE South Korea ETF, distributes twice a year. Its December 2025 payment was $1.174 per share, ex-date 19 December 2025; its June 2026 payment was $0.2981. The December 2026 date had not been announced as of 12 December.
 
@@ -186,7 +186,7 @@ A holder who does those four things will know, before the last purchase date, wh
 
 ## The rule is scheduled to change
 
-The 28 December deadline is a consequence of T+2 settlement, and T+2 has an expiry date. On 2 November 2026 the Korea Exchange, the Korea Securities Depository, Korea Securities Finance and Koscom published a joint roadmap to shorten the settlement cycle to T+1. The infrastructure is to be rebuilt by October 2027, followed by at least six months of integrated testing, with conversion expected during 2028. The final date has not been fixed.
+The 28 December deadline is a consequence of T+2 settlement, and T+2 has an expiry date. On 2 November 2026 the Korea Exchange, the Korea Securities Depository, Korea Securities Finance Corporation and Koscom published a joint roadmap to shorten the settlement cycle to T+1. The infrastructure is to be rebuilt by October 2027, followed by at least six months of integrated testing, with conversion expected during 2028. The final date has not been fixed.
 
 The change would shorten the gap in the ordinary case. The exchange's own question-and-answer on the roadmap says the last day for securing dividend and rights entitlements moves from two days before the record date to the day before it. Whether a 31 December record date would then have a 30 December last purchase date depends on whether the year-end holiday counts as a settlement day; the current rule excludes it. Foreign firms surveyed on the change were wary; 27 of 32, or 84.4%, wanted implementation in the second half of 2028 or later, citing the loss of working hours to the time difference and the need for a Korea-only night desk.
 
