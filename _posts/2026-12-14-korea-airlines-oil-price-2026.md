@@ -1,7 +1,7 @@
 ---
 title: "Crude fell 6%, jet fuel 3.4%, and four airlines traded at 52-week highs"
 description: "Korean Air, Jeju Air, Jin Air and Air Busan traded at 52-week highs as WTI settled at $77.20. The fuel they buy fell 3.4%, and the refining margin is still $35 a barrel."
-date: 2026-12-14 22:40:00 +0900
+date: 2026-12-14 22:20:00 +0900
 categories: [K-Industries]
 tags: [Korean Air, Jeju Air, Jin Air, Air Busan, Trinity Airways, jet fuel, crack spread, Brent, WTI, fuel surcharge, Asiana Airlines, IATA, KOSPI, airline stocks]
 permalink: /k-industries/korea-airlines-oil-price-2026/
