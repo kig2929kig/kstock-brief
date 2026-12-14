@@ -1,12 +1,12 @@
 ---
 title: "The KOSPI fell 5.36% on 11 December. The sidecar's brake is five minutes."
-description: "Why a sell sidecar stopped program selling at 9:07, what it leaves running, how Korea's three-stage circuit breaker differs, and the flow a dollar investor reads. Figures checked 12 December 2026."
+description: "Why a sell sidecar stopped program selling at 9:07, what it leaves running, how Korea's three-stage circuit breaker differs, and the flow a dollar investor reads. Figures checked 14 December 2026."
 date: 2026-12-12 07:00:00 +0900
 categories: [Market Basics]
 tags: [KOSPI, sidecar, circuit breaker, program trading, foreign investors, Korea Exchange, market structure, KOSDAQ]
 permalink: /market-basics/kospi-sidecar-circuit-breakers-2026/
 reading_time: 15
-updated: 2026-12-12
+updated: 2026-12-14
 image: /assets/images/korea-sidecar-circuit-breakers.png
 image_alt: "Left: the KOSPI's path on 11 December from Thursday's 5,351.09 close to a 5,064.32 close. Right: the sidecar's 5% futures threshold above the circuit breaker's three stages at 8%, 15% and 20% of the previous close, with what each one stops."
 ---
@@ -92,7 +92,7 @@ The circuit breaker is a different instrument aimed at a different object, and t
 
 Two details in that table are the ones most often lost. The second and third stages require not just a bigger fall but a *further* 1% beyond the level at which the previous stage fired — an index that goes straight from −7.9% to −15.1% does not immediately trigger stage 2. And at stage 3 no quotations are accepted at all, including cancellations, and the after-hours session does not open.
 
-The 2026 record on this side is stranger still. The KOSPI had six circuit breakers in the 27 years from the rule's introduction in December 1998 to the end of 2024. It has had **ten in 2026 by 17 October alone**: one on 15 October went off at 12:38 with the index at 5,528.05, exactly 8.00% below the previous close, and the most recent, on 6 November, came on a day that also had a sidecar; the index still closed 6.02% lower.
+The 2026 record on this side is stranger still. The KOSPI had six circuit breakers in the 27 years from the rule's introduction in December 1998 to the end of 2024. It has had **ten in 2026 by 17 October alone** — one on 15 October went off at 12:38 with the index at 5,528.05, exactly 8.00% below the previous close — **and another on 6 November**, a day that also had a sidecar; the index still closed 6.02% lower.
 
 A sidecar and a circuit breaker are therefore not rungs on one ladder. They are independent, they can fire on the same day in either order, and either can fire without the other. On Friday the futures moved 5.22% while the cash index was down about 4.2%, which is exactly the gap the two yardsticks create: the KOSPI 200 is more concentrated in the two chipmakers than the KOSPI is, and a futures contract carries leverage a cash portfolio does not.
 

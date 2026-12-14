@@ -13,8 +13,9 @@ Every figure is one cited in the article:
     leaving +12.4bn for other corporations; SK hynix foreign +103.6bn,
     individuals -654.7bn, institutions -335.9bn, leaving +887.0bn for other
     corporations
-  - 750,000 shares applied for on 14 December at the closing price of 1,191,000
-    won = 893.3bn won; the SK hynix residual is within 7bn won of that (Korea
+  - 750,000 shares applied for after the close on Friday 11 December and bought
+    on Monday 14 December at the closing price of 1,191,000 won = 893.3bn won;
+    the SK hynix residual is within 7bn won of that (Korea
     Exchange buyback application data, via MoneyToday, 14 December)
   - the electrical and electronics sector's other-corporation net buying of
     900.3bn won out of the market's 938.2bn (Yonhap, 14 December)
@@ -188,7 +189,7 @@ def make_chart() -> Path:
     hax.text(0.044, 0.348, "750,000 shares \u00d7 \u20a91,191,000 = \u20a9893.3bn", fontsize=9.0,
              fontweight="bold", va="center")
     hax.text(0.044, 0.326,
-             "SK hynix applied to buy that many on 14 December. The residual is \u20a9887.0bn \u2014 within \u20a97bn of it.",
+             "SK hynix bought that many on 14 December. The residual is \u20a9887.0bn \u2014 within \u20a97bn of it.",
              fontsize=8.4, color=INK_SOFT, va="center")
 
     # ------------------------------------ right: the programme in dates
@@ -204,8 +205,8 @@ def make_chart() -> Path:
         ("5 Nov", "The first tranche's 23.69m shares are cancelled.", GREY),
         ("24 Nov", "The daily buyback cap is lifted, to 23 February.", GOLD),
         ("30 Nov", "The daily order doubles to 700,000 shares.", GOLD),
-        ("11 Dec", "14.05m bought: 94.2% of the target.", INK_SOFT),
-        ("14 Dec", "750,000 more applied for. 120,000 left.", ACCENT),
+        ("11 Dec", "14.05m bought: 94.2%; 750,000 filed.", INK_SOFT),
+        ("14 Dec", "750,000 bought. 120,000 left.", ACCENT),
         ("15 Dec", "Target expected to be met, 44 days early.", ACCENT),
         ("28 Jan", "The original deadline, left unused.", GREY),
     ]
@@ -229,7 +230,7 @@ def make_chart() -> Path:
     # ------------------------------------------------- bottom: the tiles
     tiles = [
         ("Left to buy", "120,000", "0.8% of the 14.92m target", ACCENT),
-        ("Applied on 14 Dec", "\u20a9893bn", "750,000 shares at the close", NAVY),
+        ("Bought on 14 Dec", "\u20a9893bn", "750,000 shares at the close", NAVY),
         ("Daily pace to 11 Dec", "\u20a9815bn", "23.7% of the stock's volume", TEAL),
         ("Share of all buybacks", "90.4%", "24 Nov\u201311 Dec, both markets", GOLD),
     ]
@@ -267,7 +268,7 @@ def make_chart() -> Path:
     hax.text(
         0.026,
         0.108,
-        "13\u201314 December 2026 (94.17% on 11 December; 750,000 applied for on 14 December; 90.4% of all Korean buybacks). Figures checked 14 December 2026.",
+        "13\u201314 December 2026 (94.17% on 11 December; 750,000 applied for after the close on 11 December and bought on 14 December; 90.4% of all Korean buybacks). Figures checked 14 December 2026.",
         fontsize=7.4,
         color=MUTED,
         va="bottom",

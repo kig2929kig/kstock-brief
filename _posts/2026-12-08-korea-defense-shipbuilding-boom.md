@@ -6,12 +6,12 @@ categories: [K-Industries]
 tags: [Hanwha Aerospace, HD Hyundai, Hanwha Ocean, shipbuilding, defense exports, MASGA, Poland]
 permalink: /k-industries/korea-defense-shipbuilding-boom/
 reading_time: 14
-updated: 2026-12-08
+updated: 2026-12-14
 image: /assets/images/korea-defense-shipbuilding.png
 image_alt: "Bar charts of order backlog at 30 September 2026 (HD Korea Shipbuilding & Offshore Engineering 72.4 trillion won, Samsung Heavy 34.9, Hanwha Ocean 31.7) and new orders won in January to September 2026 (19.1, 12.4 and 7.72 billion dollars)."
 ---
 
-Two of Korea's most important export industries had very different 2026. The big three shipyards — HD Korea Shipbuilding & Offshore Engineering, Samsung Heavy Industries and Hanwha Ocean — earned ₩7.05 trillion of operating profit in the first nine months, more than in all of 2025 (₩5.93 trillion), as orders placed during the boom were finally built and delivered. Hanwha Aerospace, the flagship of K-defense, fell about 25% this year and more than 57% from its March peak, after a third-quarter earnings miss that shocked the market.
+Two of Korea's most important export industries had very different 2026s. The big three shipyards — HD Korea Shipbuilding & Offshore Engineering, Samsung Heavy Industries and Hanwha Ocean — earned ₩7.05 trillion of operating profit in the first nine months, more than in all of 2025 (₩5.93 trillion), as orders placed during the boom were finally built and delivered. Hanwha Aerospace, the flagship of K-defense, fell about 25% this year and more than 57% from its March peak, after a third-quarter earnings miss that shocked the market.
 
 Both industries are exporters selling multi-year contracts denominated in dollars and euros. The difference is the clock. A shipyard converts a backlog into revenue on a schedule it can largely see; a defense contractor books revenue when a government signs, finances and takes delivery — and a single delayed programme can wipe out a quarter.
 
@@ -28,7 +28,7 @@ Korea's arms exports have been the country's most surprising industrial success 
 | 2025 | $15.4bn |
 | 2026 (to end-November) | $10.1bn |
 
-The 2025 figure was a 62.5% increase on 2024 and included the second execution agreement to supply K2 tanks to Poland, worth about ₩9 trillion. Nothing that size was signed in 2026. Through October, Korean companies had won six weapons contracts worth ₩100bn or more, totalling just ₩4.4 trillion — a quarter of the previous year's new orders. The export markets did broaden — Norway, Spain and Croatia all signed — but the total fell.
+The 2025 figure was a 60.4% increase on 2024 and included the second execution agreement to supply K2 tanks to Poland, worth about ₩9 trillion. Nothing that size was signed in 2026. Through October, Korean companies had won six weapons contracts worth ₩100bn or more, totalling just ₩4.4 trillion — a quarter of the previous year's new orders. The export markets did broaden — Norway, Spain and Croatia all signed — but the total fell.
 
 That matters because the industry's growth has been concentrated in one customer. According to SIPRI, Poland accounted for **58% of Korea's major arms exports between 2021 and 2025**. Among the world's ten largest arms exporters, only China was more dependent on a single buyer.
 

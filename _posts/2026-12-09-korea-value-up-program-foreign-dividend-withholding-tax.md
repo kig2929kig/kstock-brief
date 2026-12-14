@@ -1,12 +1,12 @@
 ---
 title: "Korea's Value-Up Program & Foreign Dividend Withholding Tax: What Overseas Investors Need to Know"
-description: "How Korea's Value-up Program works, what the Value-up Index holds, and what a foreign shareholder keeps from a Korean dividend: 22% by default, 16.5% for US residents. Checked 9 December 2026."
+description: "How Korea's Value-up Program works, what the Value-up Index holds, and what a foreign shareholder keeps from a Korean dividend: 22% by default, 16.5% for US residents. Checked 14 December 2026."
 date: 2026-12-09 08:00:00 +0900
 categories: [Market Basics]
 tags: [Value-up, Korea discount, dividend withholding, tax treaty, KRX, FSC, W-8BEN]
 permalink: /market-basics/korea-value-up-program-foreign-dividend-withholding-tax/
 reading_time: 14
-updated: 2026-12-09
+updated: 2026-12-14
 image: /assets/images/korea-value-up-dividend-tax.png
 image_alt: "Two panels: cumulative Korean companies disclosing corporate value-up plans from 169 to 809, and the three withholding rates that apply to a Korean dividend depending on paperwork and residence."
 ---
@@ -80,7 +80,7 @@ Three details in that table are easy to miss and matter for anyone thinking of b
 
 **Membership is now tied to disclosure.** At launch, 7% of members had published a value-up plan. By the annual review effective 12 June 2026, all 100 did. The index is still rules-based, but one of its implicit tests is now participation in a government program.
 
-**The membership changes are large.** The first annual review, effective 13 June 2025, added 27 names and removed 32. The 2026 review added 20 and removed 19, including HD Hyundai Heavy Industries, HD Korea Shipbuilding & Offshore Engineering, SK Square, APR and NH Investment & Securities. Samsung Biologics and Celltrion, both KOSPI 200 members, are not in it.
+**The membership changes are large.** The first annual review, effective 13 June 2025, added 27 names and removed 32. The 2026 review added 20 names — among them HD Hyundai Heavy Industries, HD Korea Shipbuilding & Offshore Engineering, SK Square, APR and NH Investment & Securities — and removed 19, including Hyundai Rotem, Hyosung Heavy Industries and LS Electric. Samsung Biologics and Celltrion, both KOSPI 200 members, are not in it.
 
 The concentration problem that defines every Korean equity product has not been solved. In one index ETF on 10 November 2026, SK hynix was 18.1% of assets, Samsung Electronics 16.5% and SK Square — SK hynix's largest shareholder — 7.6%: about 42% in three linked stocks, against a 15% cap that applies at each review and can drift between them.
 

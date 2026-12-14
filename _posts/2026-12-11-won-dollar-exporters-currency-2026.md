@@ -1,12 +1,12 @@
 ---
 title: "The dollar hit a 21-month high on 10 December. The won is still up 8.6% this year."
-description: "A Fed hike, a 105.7 dollar index and a won quoted near 1,332 in New York: what a currency move does to Hyundai, Korean Air and KEPCO, why the KOSPI is not a currency hedge, and the arithmetic a dollar investor actually runs. Figures checked 11 December 2026."
+description: "A Fed hike, a 105.7 dollar index and a won quoted near 1,332 in New York: what a currency move does to Hyundai, Korean Air and KEPCO, why the KOSPI is not a currency hedge, and the arithmetic a dollar investor actually runs. Figures checked 14 December 2026."
 date: 2026-12-11 08:05:00 +0900
 categories: [Market Basics]
 tags: [USD/KRW, won, currency risk, exporters, Hyundai Motor, Korean Air, KEPCO, EWY, foreign investors, FOMC]
 permalink: /market-basics/won-dollar-exporters-currency-2026/
 reading_time: 15
-updated: 2026-12-11
+updated: 2026-12-14
 image: /assets/images/korea-won-exporters-two-currencies.png
 image_alt: "Left: quarterly average USD/KRW from 1,452 in the first quarter of 2025 to 1,350 assumed for the fourth quarter of 2026, with 1,501 in the second quarter of 2026 the weakest point for the won. Middle: the KOSPI's 2026 return of 27.0% in won and 37.9% in dollars. Right: disclosed currency sensitivities for Hyundai Motor, Korean Air, and the export shares of Samsung Electronics and SK hynix."
 ---
@@ -90,7 +90,7 @@ Airlines are the cleanest dollar-cost exposure on the exchange. Korean Air pays 
 | Sector | Currency structure | A weaker won (₩1,350+) | What 2026 has already done |
 | --- | --- | --- | --- |
 | Semiconductors | ~90–98% of sales abroad, in dollars; some dollar equipment costs | Raises won revenue and won operating profit | 4Q average ~₩1,350 against ₩1,501 in 2Q: a ~10% translation cut |
-| Shipbuilding | Dollar order books, won cost base, contract rates fixed at order | Gains on instalments booked after the won falls | Backlog ₩72.4tn at HD KOSEO; won 18% stronger than its June intraday low |
+| Shipbuilding | Dollar order books, won cost base, contract rates fixed at order | Gains on instalments booked after the won falls | Backlog ₩72.4tn at HD KSOE; won 18% stronger than its June intraday low |
 | Defense | Dollar export contracts, won cost base | Margin gain, with a lag | Currency tailwind outweighed by slower orders: Hanwha Aerospace −25% YTD, −57% from its March peak |
 | Autos | Dollar revenue, but a growing share of production abroad | Price competitiveness and translation gain | Hyundai: ₩169.8bn pre-tax per 5% move, now working in reverse |
 | Airlines | Dollar fuel, leases, maintenance; won ticket revenue | Higher costs, translation losses | Korean Air: ₩55bn of translation and ₩16bn of cash cost per ₩10 |
@@ -136,7 +136,7 @@ Hedging is possible and cheaper than it looks, in the sense that it pays. The on
 
 The Seoul session and the currency move were two different events that happened on the same day.
 
-The KOSPI rose 90.21 points, or 1.71%, to 5,351.09; the KOSDAQ rose 1.26% to 733.78. The index opened 3.10% higher at 5,424.23 on Broadcom's results and Nvidia's belated filing, touched 5,445.97, and then gave back 94.88 points from the high as foreign investors turned sellers. Breadth was 431 up and 424 down. Foreigners sold a net ₩456.8bn in the regular session — ₩550.1bn including after-hours — their fifth consecutive day of net selling, though at a fraction of the ₩1.06tn of 8 December and the ₩916bn of 9 December. Institutions bought ₩207.9bn and other corporations ₩943.9bn.
+The KOSPI rose 90.21 points, or 1.71%, to 5,351.09; the KOSDAQ rose 1.26% to 733.78. The index opened 3.10% higher at 5,424.23 on Broadcom's results and Nvidia's belated filing, touched 5,445.97, and then gave back 94.88 points from the high as foreign investors turned sellers. Breadth was 431 up and 424 down. Foreigners sold a net ₩456.8bn in the regular session — ₩550.1bn including after-hours — their fifth consecutive day of net selling, though at a fraction of the ₩1.06tn of 8 December and the ₩923.4bn of 9 December. Institutions bought ₩207.9bn and other corporations ₩943.9bn.
 
 The currency did none of that. The won closed at ₩1,321.2 at 15:30, before the dollar index made its move, and only reached ₩1,332 in New York, when Seoul was shut.
 
