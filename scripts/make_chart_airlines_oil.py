@@ -169,7 +169,7 @@ def chart() -> Path:
     items = [
         ("30.5m", "barrels of jet fuel a year"),
         ("$1", "a barrel is $30.5m, about ₩40bn"),
-        ("−$25.3", "a barrel since the November\naverage: ₩1.02tn a year"),
+        ("−$19.00", "a barrel since 2 December:\n₩766bn a year"),
         ("₩6.74tn", "fuel cost in 2025, 28% of total cost"),
         ("37%", "fuel's share of Q3 2026 operating cost"),
     ]
@@ -184,8 +184,8 @@ def chart() -> Path:
     ax.plot([R, 0.972], [0.306, 0.306], color=LINE, linewidth=0.9)
     ax.text(R, 0.280,
             "2025 operating profit, the whole year: ₩1.54tn.\n"
-            "The fuel fall since November is worth two thirds\n"
-            "of it, and none of it has reached the accounts yet.",
+            "The fuel fall since 2 December is worth half of it,\n"
+            "and none of it has reached the accounts yet.",
             fontsize=9.4, color=INK, va="top", linespacing=1.7)
 
     # ------------------------------------------------------------ footer
