@@ -169,7 +169,7 @@ The buyback is 120,000 shares from complete and is expected to finish on Tuesday
 
 Nothing in that sequence is a forecast. It is a schedule, and the schedule is public. The only thing the market has to decide is what the stock is worth without ₩800bn a day of company money underneath it — and the first session in which it has to decide is Wednesday.
 
-> **Update, 15 December.** The programme's last order was 120,000 shares, and it arrived on a day the KOSPI broke 5,000 before closing back above it. The investor table shows the corporate line that had been one treasury on 14 December buying ₩810.9bn on 15 December, of which SK hynix can have supplied no more than ₩139bn. <a href="{{ '/semiconductors/kospi-5000-break-sk-hynix-buyback-ends-2026/' | relative_url }}">The follow-up brief is here</a>.
+> **Update, 15 December.** The programme did not end. With the ₩20tn ceiling only 91.3% spent, SK hynix bought another 750,000 shares on 15 December — 104.2% of the 14.92m it had declared — for about ₩866bn, and completion is now expected on 16 December. The KOSPI broke 5,000 that morning and closed back above it at 5,010.04. <a href="{{ '/semiconductors/kospi-5000-break-sk-hynix-buyback-ends-2026/' | relative_url }}">The follow-up brief is here</a>.
 {: .callout}
 
 ## Sources
