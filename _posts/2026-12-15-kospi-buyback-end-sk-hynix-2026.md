@@ -1,7 +1,7 @@
 ---
 title: "The ₩18tn bid's last day: the KOSPI broke 5,000 and bought it back"
 description: "SK hynix's ₩18tn buyback came down to its last 120,000 shares on 15 December. The KOSPI fell to 4,899.99 and closed at 5,010.04 as foreigners sold a net ₩2.80tn for an eighth session."
-date: 2026-12-15 16:25:00 +0900
+date: 2026-12-15 15:42:00 +0900
 categories: [Semiconductors]
 tags: [SK hynix, Samsung Electronics, buyback, foreign investors, KOSPI, investor flows, banks, Nvidia, dollar, KOSPI 200 futures, dividends]
 permalink: /semiconductors/kospi-5000-break-sk-hynix-buyback-ends-2026/
