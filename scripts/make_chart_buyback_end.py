@@ -10,14 +10,16 @@ Every figure is one cited in the article:
   - the same four lines on 15 December 2026: foreigners -2,802.9bn,
     individuals +1,690.5bn, institutions +301.5bn, other corporations +810.9bn
     (Korea Exchange investor-type data at the close)
-  - SK hynix's remaining buyback quantity on 15 December: 120,000 shares of the
-    14,920,000 declared on 28 October 2026, worth at most about 139bn won at the
-    closing price of 1,155,000 won
-  - the programme: 14,800,000 shares (99.2%) bought for 18.2723tn won by
-    14 December, an average of 1,234,614 won a share; deadline 28 January 2027
-  - 15 December closes: KOSPI 5,010.04 (-2.36%), KOSDAQ 740.52 (+0.86%), bank
-    sector -6.71% with Hana -7.77%, Shinhan -7.40%, KB -7.14%, Woori -6.57%,
-    IBK -4.32%; USD/KRW 1,344.4 (+22.1) at the 15:30 close
+  - SK hynix bought 750,000 of its own shares on 15 December; at the closing
+    price of 1,155,000 won that is about 866bn won
+  - the programme: a declared amount of 20,000.77bn won and an expected
+    14,920,000 shares; 14,800,000 shares (99.2%) and 18.2723tn won (91.3%) by
+    14 December; 15,550,000 shares (104.2%) and about 19.14tn won (95.6%) by
+    15 December, leaving about 862bn won, or roughly 746,000 shares at the
+    close; completion expected on 16 December; original deadline 28 January 2027
+  - 15 December closes: KOSPI 5,010.04 (-2.36%), low 4,899.99; KOSDAQ 740.52
+    (+0.86%); bank sector -6.71% with Hana -7.77%, Shinhan -7.40%, KB -7.14%,
+    Woori -6.57%, IBK -4.32%; USD/KRW 1,344.4 (+22.1) at the 15:30 close
 
 Run:  python3 scripts/make_chart_buyback_end.py
 """
@@ -86,13 +88,13 @@ def make_chart() -> Path:
 
     # ---------------------------------------------------------------- header
     hax.text(0.026, 0.978,
-             "One treasury on Monday. A crowd of issuers on Tuesday.",
-             fontsize=16.8, fontweight="bold", color=INK, va="top")
+             "The bid that was supposed to end bought \u20a9866bn instead",
+             fontsize=17.2, fontweight="bold", color=INK, va="top")
     hax.text(
         0.026, 0.932,
-        "The KOSPI's \u201cother corporation\u201d line bought \u20a9938bn on 14 December and \u20a9811bn on 15 December.\n"
-        "On Monday \u20a9887bn of it was SK hynix. On Tuesday the programme had 120,000 shares left: at most \u20a9139bn.",
-        fontsize=11.4, color=MUTED, va="top", linespacing=1.62,
+        "SK hynix's \u20a920tn programme is a ceiling in won, not a share count. With the stock 4.5% lower it bought 750,000\n"
+        "more shares on 15 December \u2014 104.2% of the 14.92m it declared \u2014 and left about \u20a9860bn for 16 December.",
+        fontsize=11.2, color=MUTED, va="top", linespacing=1.62,
     )
     hax.text(0.974, 0.978, "As of 15 December 2026, close", fontsize=10.4, color=MUTED,
              ha="right", va="top")
@@ -112,9 +114,9 @@ def make_chart() -> Path:
         ax.spines[side].set_visible(False)
     ax.set_xlim(-0.6, 3.6)
     ax.set_ylim(-3100, 2200)
-    ax.set_yticks([-2000, -1000, 0, 1000, 2000])
-    ax.set_yticklabels([MINUS + "2,000", MINUS + "1,000", "0", "1,000", "2,000"],
-                       fontsize=7.4)
+    ax.set_yticks([-3000, -2000, -1000, 0, 1000, 2000])
+    ax.set_yticklabels([MINUS + "3,000", MINUS + "2,000", MINUS + "1,000", "0", "1,000", "2,000"],
+                       fontsize=7.2)
     ax.tick_params(axis="y", length=0, pad=1)
     ax.set_xticks([])
     ax.axhline(0, color=GREY, linewidth=1.0, zorder=2)
@@ -129,7 +131,7 @@ def make_chart() -> Path:
             (tue, width / 2 + 0.02, colour, "bold"),
         ):
             sign = "+" if value > 0 else MINUS
-            ax.text(i + offset, value + (110 if value > 0 else -110),
+            ax.text(i + offset, value + (100 if value > 0 else -100),
                     f"{sign}{abs(value):,.0f}", ha="center",
                     va="bottom" if value > 0 else "top",
                     fontsize=7.2, color=col, fontweight=weight, zorder=4)
@@ -151,7 +153,7 @@ def make_chart() -> Path:
     # --------------------------------------- left middle: the two residuals
     for r, (day, total, hynix, note) in enumerate([
         ("14 December", "\u20a9938.2bn", "\u20a9887.0bn", "SK hynix bought 750,000 shares that session"),
-        ("15 December", "\u20a9810.9bn", "\u2264\u20a9139bn", "the programme had 120,000 shares left to buy"),
+        ("15 December", "\u20a9810.9bn", "\u20a9866bn*", "SK hynix bought 750,000 more: 15.55m in total"),
     ]):
         y = 0.500 - r * 0.072
         hax.add_patch(FancyBboxPatch((0.030, y), 0.548, 0.062,
@@ -162,27 +164,63 @@ def make_chart() -> Path:
         hax.text(0.330, y + 0.042, f"line {total}", fontsize=8.6, color=INK_SOFT,
                  ha="left", va="center")
         hax.text(0.330, y + 0.015, f"of which SK hynix {hynix}", fontsize=8.6,
-                 color=ACCENT if r == 1 else NAVY, fontweight="bold", ha="left", va="center")
+                 color=NAVY, fontweight="bold", ha="left", va="center")
+    hax.text(0.030, 0.418,
+             "* 750,000 shares valued at the closing price of \u20a91,155,000; other corporate accounts were small net sellers.",
+             fontsize=7.2, color=MUTED, va="bottom")
 
-    # --------------------------------------- right: the buyback's last mile
-    hax.text(0.640, 0.848, "The last mile of the \u20a920tn programme", fontsize=14.2,
+    # --------------------------------------- right: shares and money
+    hax.text(0.640, 0.848, "Two percentages, one programme", fontsize=14.2,
              fontweight="bold")
     hax.text(0.640, 0.822,
-             "14,800,000 of 14,920,000 shares by 14 December, for \u20a918.2723tn.",
+             "The amount is the commitment. The share count is what it buys.",
              fontsize=9.0, color=MUTED)
 
+    # shares bar
+    sx, sw = 0.640, 0.300
+    hax.text(sx, 0.792, "Shares bought, of the 14.92m declared", fontsize=8.6,
+             color=INK_SOFT, va="bottom")
+    hax.add_patch(FancyBboxPatch((sx, 0.760), sw, 0.022,
+                                 boxstyle="round,pad=0.002,rounding_size=0.005",
+                                 linewidth=0, facecolor="#e8e2d7"))
+    hax.add_patch(FancyBboxPatch((sx, 0.760), sw, 0.022,
+                                 boxstyle="round,pad=0.002,rounding_size=0.005",
+                                 linewidth=0, facecolor=ACCENT))
+    hax.text(sx + sw, 0.766, "104.2%", fontsize=9.6, fontweight="bold", color=CARD,
+             ha="right", va="center")
+    hax.text(sx, 0.744,
+             "15,550,000 shares \u2014 past the declared count, as the filing allows.",
+             fontsize=7.6, color=MUTED, va="top")
+
+    # money bar
+    hax.text(sx, 0.716, "Money spent, of the \u20a920.00tn declared", fontsize=8.6,
+             color=INK_SOFT, va="bottom")
+    hax.add_patch(FancyBboxPatch((sx, 0.684), sw, 0.022,
+                                 boxstyle="round,pad=0.002,rounding_size=0.005",
+                                 linewidth=0, facecolor="#e8e2d7"))
+    hax.add_patch(FancyBboxPatch((sx, 0.684), sw * 0.956, 0.022,
+                                 boxstyle="round,pad=0.002,rounding_size=0.005",
+                                 linewidth=0, facecolor=NAVY))
+    hax.text(sx + sw * 0.956 - 0.006, 0.690, "95.6%", fontsize=9.6, fontweight="bold",
+             color=CARD, ha="right", va="center")
+    hax.text(sx, 0.668,
+             "\u20a919.14tn spent; \u20a9862bn left, about 746,000 shares at the close.",
+             fontsize=7.6, color=MUTED, va="top")
+
+    # ---------------------------------------------------------- timeline
     nodes = [
-        ("28 Oct", "Board approves 14.92m shares and \u20a920.00tn.", NAVY),
+        ("28 Oct", "Board approves \u20a920.00tn and 14.92m shares.", NAVY),
         ("29 Oct", "Buying begins, 350,000 shares a day.", NAVY),
         ("30 Nov", "Daily order doubles to 700,000 shares.", GOLD),
-        ("11 Dec", "14.05m bought: 94.2% of the target.", INK_SOFT),
+        ("11 Dec", "14.05m bought: 94.2% of the count.", INK_SOFT),
         ("14 Dec", "750,000 more. 14.80m: 99.2%.", INK_SOFT),
-        ("15 Dec", "The order is the last 120,000 shares.", ACCENT),
-        ("28 Jan", "The deadline the company set itself, unused.", GREY),
+        ("15 Dec", "750,000 more. 15.55m: 104.2% of the count, 95.6% of the money.", ACCENT),
+        ("16 Dec", "Completion expected: about \u20a9860bn left.", ACCENT),
+        ("28 Jan", "The original deadline, never needed.", GREY),
     ]
-    top_y, step = 0.792, 0.0315
+    top_y, step = 0.630, 0.0315
     x_line = 0.660
-    hax.plot([x_line, x_line], [top_y + 0.008, top_y - step * (len(nodes) - 1) - 0.010],
+    hax.plot([x_line, x_line], [top_y + 0.010, top_y - step * (len(nodes) - 1) - 0.012],
              color=LINE, linewidth=2.0, zorder=1)
     for i, (date, note, colour) in enumerate(nodes):
         y = top_y - step * i
@@ -191,32 +229,8 @@ def make_chart() -> Path:
                     edgecolor=CARD, linewidth=1.6, zorder=3)
         hax.text(0.640, y, date, fontsize=8.6, fontweight="bold", color=INK,
                  ha="right", va="center")
-        hax.text(0.674, y, note, fontsize=8.2,
+        hax.text(0.674, y, note, fontsize=8.0,
                  color=INK_SOFT if colour != GREY else MUTED, va="center")
-
-    # progress bar under the timeline
-    pbar_x, pbar_y, pbar_w, pbar_h = 0.640, 0.506, 0.300, 0.026
-    hax.text(0.640, 0.556, "Shares bought of the 14.92m declared", fontsize=8.8,
-             color=INK_SOFT, va="bottom")
-    hax.add_patch(FancyBboxPatch((pbar_x, pbar_y), pbar_w, pbar_h,
-                                 boxstyle="round,pad=0.002,rounding_size=0.006",
-                                 linewidth=0, facecolor="#e8e2d7"))
-    hax.add_patch(FancyBboxPatch((pbar_x, pbar_y), pbar_w * 0.992, pbar_h,
-                                 boxstyle="round,pad=0.002,rounding_size=0.006",
-                                 linewidth=0, facecolor=NAVY))
-    hax.text(pbar_x, pbar_y + pbar_h + 0.006, "99.20%", fontsize=10.2,
-             fontweight="bold", color=NAVY, va="bottom")
-    hax.text(pbar_x + pbar_w, pbar_y + pbar_h + 0.006, "120,000 shares left",
-             fontsize=9.6, fontweight="bold", color=ACCENT, va="bottom", ha="right")
-    hax.text(pbar_x, pbar_y - 0.014,
-             "\u20a918.2723tn spent at an average of \u20a91,234,614 a share.",
-             fontsize=7.6, color=MUTED, va="top")
-    hax.text(pbar_x, pbar_y - 0.032,
-             "What remains is 120,000 shares: \u2264\u20a9139bn at 15 December's close.",
-             fontsize=7.6, color=MUTED, va="top")
-    hax.text(pbar_x, pbar_y - 0.050,
-             "Half the programme is for cancellation, half for employee shares.",
-             fontsize=7.6, color=MUTED, va="top")
 
     # ---------------------------------------------- left bottom: the banks
     hax.text(0.030, 0.372, "What fell harder than the chips", fontsize=14.2,
@@ -225,7 +239,7 @@ def make_chart() -> Path:
              "Banks, closing prices on 15 December. The sector was down 6.71% with all eleven lower.",
              fontsize=8.8, color=MUTED)
 
-    bar_x0, bar_w, max_drop = 0.150, 0.280, 12.0
+    bar_x0, bar_w, max_drop = 0.150, 0.280, 10.0
     for i, (name, pct) in enumerate(BANKS):
         y = 0.308 - i * 0.038
         hax.text(0.140, y, name, fontsize=8.4, color=INK_SOFT, ha="right", va="center")
@@ -272,13 +286,13 @@ def make_chart() -> Path:
     )
     hax.text(
         0.026, 0.058,
-        "Buyback: SK hynix disclosures of 28 October 2026 (14,920,000 shares, \u20a920,000.77bn, 29 October \u2013 28 January 2027) and exchange fill data to 14 December 2026. "
-        "Sector and stock moves: Korea Exchange, 15 December 2026.",
+        "Buyback: SK hynix disclosures of 28 October 2026 (\u20a920,000.77bn, expected 14,920,000 shares, 29 October \u2013 28 January 2027), exchange fill data, and Edaily's "
+        "17:00 report of 15 December 2026 (750,000 shares, 15.55m cumulative, \u20a9866bn at the close, completion expected 16 December).",
         fontsize=7.0, color=MUTED, va="bottom",
     )
     hax.text(
         0.026, 0.040,
-        "USD/KRW is the 15:30 Seoul close. Bank moves are closing prices. Figures checked against the 15 December close. Not investment advice.",
+        "Banks and indices: Korea Exchange, 15 December 2026. USD/KRW is the 15:30 Seoul close. Figures checked against the 15 December close. Not investment advice.",
         fontsize=7.0, color=MUTED, va="bottom",
     )
 
