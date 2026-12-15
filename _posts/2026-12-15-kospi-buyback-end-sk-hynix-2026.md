@@ -108,7 +108,7 @@ On Monday, by contrast, foreigners sold ₩965bn of cash and bought ₩472.5bn o
 
 ## What replaces the bid
 
-The honest answer is: less than ₩800bn a day, and a day later than expected — about ₩862bn is left, which at Tuesday's close is roughly 746,000 shares, one more session at the current pace.
+The honest answer is: less than ₩800bn a day from 16 or 17 December, and not much less tomorrow. About ₩862bn is left, roughly 746,000 shares at Tuesday's close, which is one more session at the current pace.
 
 **29 December, ₩14.1tn of dividends.** SK hynix pays its dividend with a record date at the end of the year, and Shinhan Investment's Kang Jin-hyuk puts the amount at ₩14.1tn, with reinvestment demand arriving as the shares go ex-dividend. For a stock that is about to lose its buyback, a payment of that size to its own holders is the nearest thing to a scheduled bid in the calendar. Samsung Electronics' dividend and the usual pre-record-date buying in large caps fall in the same window; 28 December is the last session whose purchase still settles before a 31 December record date, and 30 December is the last trading day of the year.
 
@@ -134,7 +134,7 @@ The honest answer is: less than ₩800bn a day, and a day later than expected �
 
 ## What the flow figures do not say
 
-**One session is not a regime, and Tuesday was not the test.** The KOSPI fell to −4.51% and closed at −2.36% with the buyback still in the tape, buying ₩866bn. The market did not find out on Tuesday what SK hynix costs without its largest buyer; it found out that the buyer had one more day in it. The test moves to the sessions after the money runs out, and the first of those coincides with Micron's results.
+**One session is not a regime, and Tuesday was not the test.** The KOSPI fell to −4.51% and closed at −2.36% with the buyback still in the tape, buying ₩866bn. The market did not find out on Tuesday what SK hynix costs without its largest buyer; it found out that the buyer had one more day in it. The test moves to the sessions after the money runs out, and Micron's results arrive two sessions later.
 
 **A residual is a category, not a motive.** The "other corporations" line is where the exchange puts every account that is not a bank, insurer, asset manager, fund, pension fund, foreigner or individual. On Monday it was 94.5% one issuer. On Tuesday it was a crowd whose size happened to match. Reading the line as "national money" or "smart money" fails in both directions.
 
