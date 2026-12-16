@@ -12,7 +12,7 @@ It exists because most English coverage of Korea arrives in two flavours — a b
 
 ## Who writes it
 
-K-Stock Brief is written and edited by **Ingutaengu**, the pen name its author publishes under (the same name in Korean, transliterated). There is no newsroom: one person reads the filings, the exchange data and the regulators' releases, writes each article, and keeps its figures current. The name on every byline is the name to hold accountable for what is in the article, and corrections go to **kig2929kig@gmail.com**.
+K-Stock Brief is written and edited by **Ingutaengu**, the pen name its author publishes under and the name in the byline of every article here. It is a Korean nickname written in roman letters, because this site publishes in English. There is no newsroom: one person reads the filings, the exchange data and the regulators' releases, writes each article, and keeps its figures current. The name on every byline is the name to hold accountable for what is in the article, and corrections go to **kig2929kig@gmail.com**.
 
 Three rules come with that, and they are checkable in the articles themselves:
 
