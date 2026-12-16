@@ -1,7 +1,7 @@
 ---
 title: "Europe cleared the way for hands-off driving. Seoul's small caps ran 30%"
 description: "On 16 December the KOSPI closed up 0.59% after falling 2.95%, and eight Korean sensor names closed 7% to 30% higher, on an EU committee vote clearing the way for a Level 2 Tesla system."
-date: 2026-12-16 15:55:00 +0900
+date: 2026-12-16 10:30:00 +0900
 categories: [K-Industries]
 tags: [Tesla, assisted driving, TAD, EU type approval, TCMV, RDW, Smart Radar System, FuronTeer, Nextchip, StradVision, Telechips, Motrex, Tinkware, KOSDAQ, KOSPI, autonomous driving, robotaxi, Seoul, valuation, foreign investors]
 permalink: /k-industries/korea-autonomous-driving-tesla-tad-2026/
