@@ -1,5 +1,5 @@
 ---
-title: "EWY vs FLKR vs Direct KRX: Comparing Fees, Dividend Mechanics, and Currency Exposure"
+title: "EWY vs FLKR vs Direct KRX: Fees, Dividend Tax and the Won"
 description: "EWY at 0.59%, FLKR at 0.09%, or the Seoul-listed shares: what each route costs, how Korean dividend tax reaches you, and where the won exposure sits. Official figures to 9 December 2026."
 date: 2026-12-09 10:00:00 +0900
 categories: [ETFs]

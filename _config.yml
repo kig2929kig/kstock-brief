@@ -17,8 +17,8 @@ timezone: Asia/Seoul
 date_format: "%B %-d, %Y"
 
 author:
-  name: "K-Stock Brief"
-  bio: "An English-language brief on Korean equities, written from Seoul and updated with primary sources."
+  name: "Ingutaengu"
+  bio: "K-Stock Brief is written and edited by Ingutaengu, the pen name its author publishes under. Independent, English-language research on Korean equities, written from Seoul."
 
 # SEO / feed / sitemap
 # No Twitter/X handle is configured, so jekyll-seo-tag omits twitter cards.
@@ -51,7 +51,7 @@ defaults:
       type: posts
     values:
       layout: post
-      author: "K-Stock Brief"
+      author: "Ingutaengu"
   - scope:
       path: ""
       type: pages

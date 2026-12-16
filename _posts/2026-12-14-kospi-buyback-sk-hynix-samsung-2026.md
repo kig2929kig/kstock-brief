@@ -1,5 +1,5 @@
 ---
-title: "The KOSPI's largest buyer was buying its own shares. The programme ends on 15 December."
+title: "The KOSPI's largest buyer was buying its own shares. It ends 15 December."
 description: "Foreigners sold ₩965bn of KOSPI shares on 14 December, a seventh session. The 'other corporation' line bought ₩938bn, nearly all of it SK hynix's own buyback, which runs out on 15 December."
 date: 2026-12-14 17:20:00 +0900
 categories: [Semiconductors]

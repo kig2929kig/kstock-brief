@@ -1,5 +1,5 @@
 ---
-title: "Korea's Value-Up Program & Foreign Dividend Withholding Tax: What Overseas Investors Need to Know"
+title: "Korea's Value-Up Program and Foreign Dividend Withholding Tax"
 description: "How Korea's Value-up Program works, what the Value-up Index holds, and what a foreign shareholder keeps from a Korean dividend: 22% by default, 16.5% for US residents. Checked 14 December 2026."
 date: 2026-12-09 08:00:00 +0900
 categories: [Market Basics]

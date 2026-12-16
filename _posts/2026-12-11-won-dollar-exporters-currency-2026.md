@@ -1,6 +1,6 @@
 ---
-title: "The dollar hit a 21-month high on 10 December. The won is still up 8.6% this year."
-description: "A Fed hike, a 105.7 dollar index and a won quoted near 1,332 in New York: what a currency move does to Hyundai, Korean Air and KEPCO, why the KOSPI is not a currency hedge, and the arithmetic a dollar investor actually runs. Figures checked 14 December 2026."
+title: "The dollar hit a 21-month high. The won is still up 8.6% this year."
+description: "A Fed hike, a 105.7 dollar index and a won near 1,332: what a currency move does to Hyundai, Korean Air and KEPCO, and why the KOSPI is not a currency hedge. Checked 14 December 2026."
 date: 2026-12-11 08:05:00 +0900
 categories: [Market Basics]
 tags: [USD/KRW, won, currency risk, exporters, Hyundai Motor, Korean Air, KEPCO, EWY, foreign investors, FOMC]

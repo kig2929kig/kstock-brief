@@ -1,6 +1,6 @@
 ---
-title: "The yen costs more from Friday. The exchange rate is the other leg of the carry trade."
-description: "Why the Bank of Japan's expected 18 December rise to 1.50% is 25 basis points and not much else, what a yen-funded position does when it is unwound, how this week differs from August 2024, and the Korean flow figures that say December's selling began somewhere else. Figures checked 13 December 2026."
+title: "The yen costs more from Friday. The carry trade's other leg."
+description: "The Bank of Japan's 18 December rise to 1.50% is 25 basis points: what an unwound yen-funded position does, and the Korean flows that say December's selling began elsewhere. Checked 13 December 2026."
 date: 2026-12-13 09:45:00 +0900
 categories: [Market Basics]
 tags: [Bank of Japan, yen carry trade, USD/JPY, JPY/KRW, foreign investors, KOSPI, foreign ownership, FOMC, monetary policy]

@@ -1,5 +1,5 @@
 ---
-title: "K-Food & K-Beauty Global Exports: Inside Samyang Foods, Cosmax, and Amorepacific"
+title: "K-Food and K-Beauty Exports: Samyang, Cosmax, Amorepacific"
 description: "Korea's consumer exports hit a record $28.65bn as the US overtook China. What the customs data shows, and what Samyang Foods, Cosmax, Amorepacific and APR reported for Q3. Checked 9 December 2026."
 date: 2026-12-09 09:00:00 +0900
 categories: [K-Industries]
