@@ -203,7 +203,7 @@ def panel_attribution(ax) -> None:
     bare(ax)
 
     panel_title(ax, "2", "Where the 113.97 points came from",
-                "KOSPI points contributed, 17 December 2026. Two shares did two-thirds of it; 574 shares rose and 286 fell.")
+                "KOSPI points contributed, 17 December 2026. Two shares did two-thirds of it; 575 shares rose and 287 fell.")
 
 
 def panel_flows(ax) -> None:
