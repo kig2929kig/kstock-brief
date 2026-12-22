@@ -1,7 +1,7 @@
 ---
 title: "Samsung's and SK hynix's China fab licences expire on 31 December"
 description: "Eight days before they expire, the annual US licences for Samsung's Xi'an NAND and SK hynix's Wuxi DRAM and Dalian NAND plants are unrenewed. What they cover, and what the MATCH Act does not."
-date: 2026-12-23 08:00:00 +0900
+date: 2026-12-23 07:30:00 +0900
 categories: [Semiconductors]
 tags: [Samsung Electronics, SK hynix, China fabs, Xi'an, Wuxi, Dalian, export controls, US Commerce Department, BIS, validated end user, VEU, annual licence, MATCH Act, Export Controls Modernization Act, S.6088, Donald Trump, NAND, DRAM, 286-layer NAND, 240-layer NAND, YMTC, KOSPI, Philadelphia Semiconductor Index, Nvidia, S&P Global, Jusung Engineering, Hanmi Semiconductor, Wonik IPS, foreign investors]
 permalink: /semiconductors/samsung-sk-hynix-china-fab-licenses-dec31-2026/
