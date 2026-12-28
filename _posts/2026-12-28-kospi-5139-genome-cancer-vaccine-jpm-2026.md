@@ -239,7 +239,7 @@ The theme grouping came from market trackers: eBest Investment & Securities' clo
 
 Dates: J.P. Morgan Healthcare Conference official page; DailyPharm, MTN and iNews24, December 2026; Macrogen DART/KIND 20261228000250; Korea Exchange market-alert notices; AP, 27 December 2026. Moderna's JPM slot is from an independent conference tracker's list of announced presenters.
 
-For Biotoxtech, the proof points are simpler and earlier: the ₩59.9bn backlog turning into fourth-quarter and 2027 revenue, K Prime Research's margin at higher utilisation, and whether the equity conversion and ₩3bn convertible bonds cut the debt burden rather than just move it. For Psomagen, the next disclosure is the fourth-quarter report and any new ModernaTX single-supply filing; the last one expired on 30 June 2025. For Macrogen, the IR on 29 December is a chance to explain what share of the vaccine value chain it is actually paid for; the market will hear it against the KRX warning.
+For Biotoxtech, the proof points are simpler and earlier: the ₩59.9bn backlog turning into fourth-quarter and 2027 revenue, K Prime Research's margin at higher utilisation, and whether the equity conversion and ₩3bn convertible bonds cut the debt burden rather than just move it. For Psomagen, the next disclosure is the fourth-quarter report and any new ModernaTX single-supply filing; the last disclosed ModernaTX contract ran to 30 June 2025. For Macrogen, the IR on 29 December is a chance to explain what share of the vaccine value chain it is actually paid for; the market will hear it against the KRX warning.
 
 ## How to check this yourself
 
