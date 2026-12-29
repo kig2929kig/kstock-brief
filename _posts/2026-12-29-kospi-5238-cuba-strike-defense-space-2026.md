@@ -1,7 +1,7 @@
 ---
 title: "The KOSPI rose 1.93% as a Cuba strike lifted defense and space stocks"
 description: "The KOSPI closed at 5,238.44 on 29 December, up 1.93%. Hanwha Systems rose 13.12% and Spear 22.07% as a US strike on Cuba and a ₩40tn aerospace fund lifted defense and space stocks."
-date: 2026-12-29 21:40:00 +0900
+date: 2026-12-29 21:20:00 +0900
 categories: [K-Industries]
 tags: [KOSPI, KOSDAQ, Korea Exchange, investor flows, foreign investors, institutions, retail investors, ex-dividend, dividend, Cuba, Havana, US Southern Command, F-35, Donald Trump, Pete Hegseth, Miguel Diaz-Canel, Cuba strike, Brent, WTI, oil, won, Hanwha Systems, Hanwha Aerospace, Hyundai Rotem, Korea Aerospace Industries, KAI, LIG Defense & Aerospace, Hanwha, Nearthlab, drone, counter-drone, autonomous combat AI, LLM, Physical AI, KAIST, KRIT, TICN-II, K2 tank, Marine Corps, DAPA, National Growth Fund, Korea Development Bank Act, aerospace, quantum, SpaceX, USSF-494, Falcon 9, Starshield, SDN Backbone, Vandenberg, Starship, double catch, Spear, HVM, Nara Space Technology, Deoksan Nepcores, Sensorview, Almech, Satrec Initiative, K-SSA, special alloys, superalloy, Export Controls Modernization Act, S.6088, China fab licences, valuation, closing prices]
 permalink: /k-industries/kospi-5238-cuba-strike-defense-space-2026/
