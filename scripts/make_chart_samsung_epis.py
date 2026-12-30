@@ -34,8 +34,11 @@ Every figure below is one cited in the article.
     require an additional clinical study (efficacy or PD) only if necessary
     and with written notice. Sec. 603: citizen petition within 60 days of
     the facts becoming known; FDA may deny delay-motivated or facially
-    invalid petitions; 150-day deadline removed. Bill awaits the
-    President's signature.
+    invalid petitions; 150-day deadline removed. Signed into law by
+    President Trump on 29 December 2026; Public Law number pending
+    (Congress.gov still shows 12/22/2026 Presented to President as of
+    30 December 2026 KST). Sec. 601 transition date 29 December 2026 +
+    60 days = Saturday 27 February 2027.
   - FDA analysis reported with the October 2025 draft guidance: comparative
     efficacy studies take 1-3 years and cost an average of $24 million.
   - CBO cost estimate of 15 December 2026 (publication 63031), as reported
@@ -259,7 +262,7 @@ def panel_bill(ax) -> None:
             transform=ax.transAxes, fontsize=6.6, color=MUTED, va="center")
 
     panel_title(ax, "2", "Three pillars of H.R. 2290, Title VI",
-                "Secs. 601" + MINUS + "603, Health Care Extenders and Improvement Act, as passed; not law yet.")
+                "Secs. 601" + MINUS + "603, Health Care Extenders and Improvement Act, signed into law 29 December 2026.")
 
 
 # ---------------------------------------------------------------- panel 3
@@ -381,13 +384,13 @@ def main() -> Path:
     gs4 = gs[1, 1].subgridspec(2, 1, height_ratios=[3.3, 1.0], hspace=0.45)
 
     fig.text(0.065, 0.958,
-             "The KOSPI fell 2.21%. Samsung Epis Holdings rose 14.16% on a bill not yet law",
+             "The KOSPI fell 2.21%. Samsung Epis Holdings rose 14.16% on a US biosimilar bill, now law",
              fontsize=18.5, color=INK, fontweight="bold", va="top")
     fig.text(0.065, 0.916,
              "Samsung Epis Holdings (0126Z0) closed " + WON + "403,000 (+" + WON + "50,000, +14.16%) against a " + WON + "353,000 prior close; Samsung Biologics +2.93%; Celltrion +2.89%; KOSPI " + MINUS + "2.21%.",
              fontsize=10.0, color=INK_SOFT, va="top")
     fig.text(0.065, 0.885,
-             "H.R. 2290 (Health Care Extenders and Improvement Act) cleared Congress on 20 December. It awaits President Trump's signature, and is not law yet.",
+             "H.R. 2290 (Health Care Extenders and Improvement Act) cleared Congress on 20 December and was signed into law on 29 December 2026; Public Law number pending.",
              fontsize=10.0, color=INK_SOFT, va="top")
 
     panel_movers(fig.add_subplot(gs[0, 0]))
@@ -401,14 +404,14 @@ def main() -> Path:
              "Seoul prices are 15:30 KST closes on 22 December 2026. Flows are Korea Exchange main-board provisional tallies (15:35-15:45), excluding Nextrade; individual stock flows are KIS provisional.",
              fontsize=8.1, color=INK_SOFT, va="top", linespacing=1.5)
     fig.text(0.065, 0.127,
-             "Bill: House 358-6 on 14 December, Senate by voice vote at 3:16 a.m. on 20 December. Sec. 601 transition date is 60 days after enactment; Sec. 602 applies to development meetings and applications filed on or after enactment.",
+             "Bill: House 358-6 on 14 December, Senate voice vote 3:16 a.m. on 20 December; signed 29 December 2026. Sec. 601 transition date is 60 days after enactment (27 February 2027); Sec. 602 applies to filings on or after enactment.",
              fontsize=8.1, color=INK_SOFT, va="top", linespacing=1.5)
     fig.text(0.065, 0.106,
              "CBO score of 15 December 2026 (publication 63031) as reported by Electronic Times. The bill does not change state pharmacy substitution laws or PBM formularies, and it makes no recommendation about any security.",
              fontsize=8.1, color=INK_SOFT, va="top", linespacing=1.5)
 
     fig.text(0.065, 0.036,
-             "Sources: KRX closes via Yonhap, Seoul Shinmun, ETnews, Hankyung Market and Maedong; bill text at Congressional Record H7092-H7094, clerk.house.gov Roll Call 356 and Cogent Law; Center for Biosimilars;",
+             "Sources: KRX closes via Yonhap, Seoul Shinmun, ETnews, Hankyung Market and Maedong; bill text at Congressional Record H7092-H7094, clerk.house.gov Roll Call 356 and Cogent Law; Center for Biosimilars; E&C Committee release, 29 December 2026;",
              fontsize=7.2, color=MUTED, va="bottom", linespacing=1.5)
     fig.text(0.065, 0.018,
              "CBO publication 63031; KoreaBIO report (October 2026) via Yonhap and Health Chosun; Samsung Bioepis Q3 2026 DART disclosure via StockPlus; Samsung Epis Holdings semi-annual report (August 2026). Not investment advice.",
