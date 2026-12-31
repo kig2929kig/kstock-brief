@@ -80,7 +80,7 @@ def main() -> Path:
             fontsize=9.6, color=INK_SOFT, ha="left", va="center")
 
     ax.text(0.075, 0.145,
-            "\ub0b4\ub144\uc5d0\ub3c4 \uc88b\uc740 \ub274\uc2a4\uc640 \ud568\uaed8 \ub2e4\uc2dc \ucc3e\uc544\ub650\uaca0\uc2b5\ub2c8\ub2e4.",
+            "\ub0b4\ub144\uc5d0\ub3c4 \uc88b\uc740 \ub274\uc2a4\uc640 \ud568\uaed8 \ub2e4\uc2dc \ucc3e\uc544\ubd59\uaca0\uc2b5\ub2c8\ub2e4.",
             fontproperties=sans, fontsize=10.0, color=MUTED, ha="left", va="center")
 
     out = OUT / "korea-2027-new-year-greeting.png"
